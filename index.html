@@ -7,47 +7,22 @@
 <meta name="description" content="大学英语四级、六级复习资料站：核心词汇、语法考点、写作模板、翻译热词、实时翻译练习、听力阅读技巧与自测题库。">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
 <style>
-:root{
-  --bg:#f5f7fc;
-  --card:#ffffff;
-  --ink:#16202f;
-  --ink2:#5b6a82;
-  --ink3:#8b98ae;
-  --line:#e6eaf4;
-  --brand:#2f4bff;
-  --brand-d:#1c33d6;
-  --brand-l:#eef1ff;
-  --mint:#00b894;
-  --amber:#ff9f43;
-  --rose:#f2557a;
-  --r:18px;
-  --shadow:0 12px 32px rgba(23,39,84,.08);
-  --shadow-s:0 4px 14px rgba(23,39,84,.06);
-}
+:root{--bg:#f5f7fc;--card:#fff;--ink:#16202f;--ink2:#5b6a82;--ink3:#8b98ae;--line:#e6eaf4;--brand:#2f4bff;--brand-d:#1c33d6;--brand-l:#eef1ff;--mint:#00b894;--amber:#ff9f43;--rose:#f2557a;--r:18px;--shadow:0 12px 32px rgba(23,39,84,.08);--shadow-s:0 4px 14px rgba(23,39,84,.06)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
-  background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(900px 500px at 88% -8%,rgba(47,75,255,.10),transparent 62%),
-                   radial-gradient(700px 420px at -5% 8%,rgba(0,184,148,.10),transparent 60%);
-  background-repeat:no-repeat;
-}
+body{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;background-image:radial-gradient(900px 500px at 88% -8%,rgba(47,75,255,.10),transparent 62%),radial-gradient(700px 420px at -5% 8%,rgba(0,184,148,.10),transparent 60%);background-repeat:no-repeat}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,92vw);margin:0 auto}
-
 .topbar{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.82);border-bottom:1px solid var(--line)}
 .topbar-in{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;gap:18px;height:66px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.2px;flex:0 0 auto}
 .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7c8bff 60%,var(--mint));color:#fff;display:grid;place-items:center;font-family:"Noto Serif SC",serif;font-size:15px;box-shadow:0 6px 16px rgba(47,75,255,.28)}
-.logo span{transform:translateY(-1px)}
 .nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
 .nav::-webkit-scrollbar{display:none}
 .nav a{padding:8px 13px;border-radius:10px;font-size:14px;color:var(--ink2);white-space:nowrap;transition:.2s}
 .nav a:hover{background:var(--brand-l);color:var(--brand-d)}
 .nav a.on{background:var(--brand);color:#fff;font-weight:500;box-shadow:0 6px 16px rgba(47,75,255,.25)}
 .tb-tag{font-size:12px;color:var(--ink3);border:1px solid var(--line);padding:4px 10px;border-radius:999px;flex:0 0 auto}
-
 .view{display:none;padding:34px 0 70px;animation:fade .35s ease}
 .view.on{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -66,7 +41,6 @@ h3{font-size:16.5px;margin:0 0 8px}
 .g3{grid-template-columns:repeat(3,1fr)}
 .g4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
-
 .hero{padding:26px 0 6px}
 .hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand),#7b61ff 55%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{margin-top:14px;font-size:16px}
@@ -81,25 +55,21 @@ h3{font-size:16.5px;margin:0 0 8px}
 .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow-s)}
 .stat b{display:block;font-size:23px;font-family:"Noto Serif SC",serif;color:var(--brand-d)}
 .stat span{font-size:12.5px;color:var(--ink3)}
-
 .entry{display:block;position:relative;overflow:hidden;transition:.25s}
 .entry:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfd8f5}
 .entry .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:19px;margin-bottom:12px;background:var(--brand-l);color:var(--brand-d)}
 .entry p{color:var(--ink2);font-size:13.8px;margin:0}
 .entry .arr{position:absolute;right:20px;top:22px;color:#c3cbe6;font-size:18px;transition:.2s}
 .entry:hover .arr{color:var(--brand);transform:translateX(3px)}
-
 table{width:100%;border-collapse:collapse;font-size:14px;overflow:hidden;border-radius:12px}
 thead th{background:#f2f5fd;color:var(--ink2);font-weight:600;text-align:left;padding:11px 14px;font-size:13px;white-space:nowrap}
 tbody td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tbody tr:hover{background:#fafbff}
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
-
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-l);color:var(--brand-d);font-weight:500;margin-right:6px}
 .chip.m{background:rgba(0,184,148,.12);color:#008768}
 .chip.a{background:rgba(255,159,67,.14);color:#c96a00}
 .chip.r{background:rgba(242,85,122,.12);color:#c32a4f}
-
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
 .seg{display:inline-flex;background:#eef1f9;border-radius:11px;padding:3px}
 .seg button{border:0;background:transparent;padding:7px 14px;border-radius:9px;font-size:13.5px;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.2s}
@@ -109,7 +79,6 @@ input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,
 .wd{font-weight:600;color:var(--brand-d)}
 mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;padding:0 2px}
 .phon{color:var(--ink3);font-size:12.8px;font-variant-numeric:tabular-nums}
-
 .flashcard{perspective:1400px;cursor:pointer;user-select:none;height:320px}
 .fc-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,.2,.2,1)}
 .flashcard.flip .fc-inner{transform:rotateY(180deg)}
@@ -128,7 +97,6 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .fc-count{font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .progress{height:6px;background:#e8ecf7;border-radius:99px;overflow:hidden;flex:1;min-width:120px}
 .progress i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--mint));border-radius:99px;transition:width .3s}
-
 .q{border-left:3px solid var(--brand-l);padding-left:16px;margin-bottom:22px}
 .q:last-child{margin-bottom:0}
 .q-t{font-weight:500;font-size:15px;margin-bottom:10px}
@@ -142,7 +110,6 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .exp{margin-top:8px;font-size:13.5px;color:var(--ink2);background:#f7f9ff;border-radius:9px;padding:9px 12px;display:none}
 .exp.show{display:block}
 .score{position:sticky;top:80px;z-index:5}
-
 .plan-day{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
 .plan-day:last-child{border-bottom:0}
 .plan-day input{appearance:none;width:20px;height:20px;border:1.6px solid #cdd6ea;border-radius:6px;flex:0 0 auto;margin-top:3px;cursor:pointer;position:relative;transition:.18s}
@@ -150,23 +117,18 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .plan-day input:checked::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:13px;display:grid;place-items:center}
 .plan-day label{font-size:14px;cursor:pointer;color:var(--ink2)}
 .plan-day input:checked + label{color:var(--ink3);text-decoration:line-through}
-
 .note{border-radius:14px;padding:14px 18px;font-size:14px;background:#f3f7ff;border:1px solid #dde6ff;color:#33456b}
 .note b{color:var(--brand-d)}
 .note.warn{background:#fff8ef;border-color:#ffe3c4;color:#7a4a11}
 .note.good{background:#f1fbf7;border-color:#c9f0e1;color:#0a5c46}
-
 .steps{counter-reset:s;display:grid;gap:12px}
 .step{display:flex;gap:14px;align-items:flex-start}
 .step::before{counter-increment:s;content:counter(s);flex:0 0 auto;width:26px;height:26px;border-radius:9px;background:var(--brand-l);color:var(--brand-d);display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:2px}
 .step p{margin:0;font-size:14px;color:var(--ink2)}
 .step b{color:var(--ink)}
-
 .tpl{background:#fbfcff;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;margin-bottom:10px}
 .tpl .en{color:#1a2b4d;font-family:Georgia,"Noto Serif SC",serif;line-height:1.85}
 .tpl .cn{color:var(--ink3);font-size:13px;margin-top:6px}
-
-/* 实时翻译 */
 textarea{width:100%;min-height:176px;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:15px;font-family:inherit;line-height:1.85;resize:vertical;outline:none;color:var(--ink);background:#fcfdff}
 textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,255,.10)}
 .tr-out{font-size:15.5px;line-height:2.05;background:#fbfcff;border:1px solid var(--line);border-radius:14px;padding:16px;min-height:176px;font-family:Georgia,"Noto Serif SC",serif;word-break:break-word}
@@ -180,13 +142,8 @@ textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,255,.10
 .chipk em{font-style:normal;color:var(--ink3);font-size:12px;margin-left:5px}
 .tr-legend{font-size:12.5px;color:var(--ink3);margin-top:10px}
 .tr-legend i{font-style:normal;display:inline-block;margin-right:12px}
-
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-size:13px;text-align:center;background:#fff}
-@media(max-width:860px){
-  .tb-tag{display:none}
-  .flashcard{height:290px}
-  .fc-bar{gap:8px}
-}
+@media(max-width:860px){.tb-tag{display:none}.flashcard{height:290px}.fc-bar{gap:8px}}
 @media print{.topbar,footer,.hero-cta{display:none}.view{display:block!important}}
 </style>
 </head>
@@ -210,7 +167,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
 
 <main class="wrap">
 
-<!-- ================= 首页 ================= -->
+<!-- ===== 首页 ===== -->
 <section class="view on" id="view-home">
   <div class="hero">
     <div class="kicker">CET-4 · CET-6</div>
@@ -231,12 +188,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 
   <div class="sec">
-    <div class="sec-head">
-      <div>
-        <h2>考试结构与时间分配</h2>
-        <p>四级与六级均为 710 分制，四模块比例一致，差别在题量、语速与词汇难度。</p>
-      </div>
-    </div>
+    <div class="sec-head"><div><h2>考试结构与时间分配</h2><p>四级与六级均为 710 分制，四模块比例一致，差别在题量、语速与词汇难度。</p></div></div>
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>模块</th><th>四级</th><th>六级</th><th>分值</th><th>占比</th></tr></thead>
@@ -300,7 +252,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 四级专区 ================= -->
+<!-- ===== 四级专区 ===== -->
 <section class="view" id="view-cet4">
   <div class="kicker">CET-4</div>
   <h1>四级专区</h1>
@@ -460,7 +412,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 六级专区 ================= -->
+<!-- ===== 六级专区 ===== -->
 <section class="view" id="view-cet6">
   <div class="kicker">CET-6</div>
   <h1>六级专区</h1>
@@ -572,7 +524,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 实时翻译 ================= -->
+<!-- ===== 实时翻译 ===== -->
 <section class="view" id="view-translate">
   <div class="kicker">Live translate</div>
   <h1>实时翻译练习</h1>
@@ -600,10 +552,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
       <div class="card">
         <h3 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px">参考译法 <span class="muted" id="trDir" style="font-weight:400">中 → 英</span></h3>
         <div class="tr-out" id="trOut"><span class="muted">在左侧输入内容，这里会实时生成。</span></div>
-        <div class="tr-legend">
-          <i>蓝色 = 已匹配词块</i>
-          <i>红色 = 词库未收录，考场上换成简单说法</i>
-        </div>
+        <div class="tr-legend"><i>蓝色 = 已匹配词块</i><i>红色 = 词库未收录，考场上换成简单说法</i></div>
         <div class="note" id="trTip" style="margin-top:12px;display:none"></div>
       </div>
     </div>
@@ -625,7 +574,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 词汇闪卡 ================= -->
+<!-- ===== 词汇闪卡 ===== -->
 <section class="view" id="view-words">
   <div class="kicker">Vocabulary</div>
   <h1>词汇闪卡</h1>
@@ -679,16 +628,16 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 自测 ================= -->
+<!-- ===== 自测 ===== -->
 <section class="view" id="view-quiz">
   <div class="kicker">Self-test</div>
   <h1>能力自测</h1>
   <p class="lead">18 道题，覆盖高频词汇辨析与核心语法。选完点“提交答案”查看得分与逐题解析，建议 15 分钟内完成。</p>
 
   <div class="sec" style="margin-top:26px">
-    <div class="grid" style="grid-template-columns:1fr 280px;align-items:start;gap:20px" id="quizLayout">
+    <div class="grid" style="grid-template-columns:1fr 280px;align-items:start;gap:20px">
       <div class="card" id="quizBox"></div>
-      <div class="card score" id="scoreBox">
+      <div class="card score">
         <h3>答题进度</h3>
         <p class="muted" style="margin-bottom:12px">已答 <b id="answered">0</b> / 18</p>
         <div class="progress" style="height:8px"><i id="quizBar" style="width:0%"></i></div>
@@ -706,7 +655,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   </div>
 </section>
 
-<!-- ================= 学习计划 ================= -->
+<!-- ===== 学习计划 ===== -->
 <section class="view" id="view-plan">
   <div class="kicker">Study plan</div>
   <h1>8 周学习计划</h1>
@@ -763,7 +712,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
 </footer>
 
 <script>
-/* ================= 数据 ================= */
+/* ===== 数据：词汇 ===== */
 var WORDS = [
   {w:"abandon",p:"/əˈbændən/",o:"v.",m:"放弃；抛弃；遗弃",e:"He abandoned his plan to study abroad.",lv:4},
   {w:"absorb",p:"/əbˈsɔːb/",o:"v.",m:"吸收；使专心",e:"Plants absorb carbon dioxide from the air.",lv:4},
@@ -813,7 +762,6 @@ var WORDS = [
   {w:"compete",p:"/kəmˈpiːt/",o:"v.",m:"竞争；比赛",e:"Small shops find it hard to compete with malls.",lv:4},
   {w:"comprehensive",p:"/ˌkɒmprɪˈhensɪv/",o:"a.",m:"全面的；综合的",e:"The book offers a comprehensive review.",lv:4},
   {w:"concentrate",p:"/ˈkɒnsntreɪt/",o:"v.",m:"集中（注意力）；浓缩",e:"I can't concentrate with the TV on.",lv:4},
-
   {w:"abolish",p:"/əˈbɒlɪʃ/",o:"v.",m:"废除；取消",e:"The law abolishing the tax was passed last year.",lv:6},
   {w:"abrupt",p:"/əˈbrʌpt/",o:"a.",m:"突然的；生硬的",e:"The meeting came to an abrupt end.",lv:6},
   {w:"absurd",p:"/əbˈsɜːd/",o:"a.",m:"荒谬的；可笑的",e:"It seems absurd to blame the weather.",lv:6},
@@ -856,6 +804,7 @@ var WORDS = [
   {w:"diminish",p:"/dɪˈmɪnɪʃ/",o:"v.",m:"减少；削弱",e:"The pain gradually diminished.",lv:6}
 ];
 
+/* ===== 数据：自测题 ===== */
 var QUIZ = [
   {q:"The company had to ______ the project because of the funding cut.",o:["abandon","abolish","absorb","abuse"],a:0,e:"abandon 指放弃（计划、项目）；abolish 指废除（制度、法律）。"},
   {q:"New regulations are intended to ______ plastic waste.",o:["cure","curb","curl","curve"],a:1,e:"curb 抑制、控制；curve 是“弯曲”，拼写相近但词义无关。"},
@@ -877,188 +826,7 @@ var QUIZ = [
   {q:"The two universities ______ on the research project last year.",o:["coincided","comprised","collaborated","consolidated"],a:2,e:"collaborate on 就……开展合作。"}
 ];
 
-/* ================= 视图切换 ================= */
-function goView(){
-  var id = (location.hash || "#home").replace("#","");
-  var target = document.getElementById("view-" + id);
-  if(!target){ id = "home"; target = document.getElementById("view-home"); }
-  var views = document.querySelectorAll(".view");
-  for(var i=0;i<views.length;i++) views[i].classList.remove("on");
-  target.classList.add("on");
-  var links = document.querySelectorAll("[data-nav]");
-  for(var j=0;j<links.length;j++){
-    links[j].classList.toggle("on", links[j].getAttribute("data-nav") === id);
-  }
-  window.scrollTo(0,0);
-}
-window.addEventListener("hashchange",goView);
-goView();
-
-/* ================= 词表渲染 ================= */
-function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
-function hi(text,kw){
-  if(!kw) return esc(text);
-  var idx = text.toLowerCase().indexOf(kw.toLowerCase());
-  if(idx < 0) return esc(text);
-  return esc(text.slice(0,idx)) + "<mark>" + esc(text.slice(idx, idx+kw.length)) + "</mark>" + esc(text.slice(idx+kw.length));
-}
-function renderTable(tbodyId, lv, kw){
-  var tb = document.getElementById(tbodyId);
-  if(!tb) return;
-  var rows = "", n = 0;
-  for(var i=0;i<WORDS.length;i++){
-    var d = WORDS[i];
-    if(lv && d.lv !== lv) continue;
-    if(kw){
-      var s = (d.w + d.m).toLowerCase();
-      if(s.indexOf(kw.toLowerCase()) < 0) continue;
-    }
-    n++;
-    rows += "<tr><td class='wd'>" + hi(d.w,kw) + "</td><td class='phon'>" + d.p + "</td><td>" + d.o + "</td><td>" + hi(d.m,kw) + "<br><span class='phon'>" + esc(d.e) + "</span></td></tr>";
-  }
-  tb.innerHTML = rows || "<tr><td colspan='4' class='muted'>没有匹配的词条</td></tr>";
-}
-renderTable("tbl4", 4, "");
-renderTable("tbl6", 6, "");
-
-var q4 = document.getElementById("q4");
-if(q4) q4.addEventListener("input", function(){ renderTable("tbl4", 4, this.value.trim()); });
-var q6 = document.getElementById("q6");
-if(q6) q6.addEventListener("input", function(){ renderTable("tbl6", 6, this.value.trim()); });
-
-var seg4 = document.getElementById("seg4");
-if(seg4){
-  seg4.addEventListener("click", function(e){
-    var b = e.target.closest("button");
-    if(!b) return;
-    var btns = seg4.querySelectorAll("button");
-    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
-    b.classList.add("on");
-    var lv = +b.getAttribute("data-lv");
-    var kw = (q4.value || "").trim();
-    renderTable("tbl4", lv, kw);
-  });
-}
-
-/* ================= 闪卡 ================= */
-var fcState = {lv:"all", list:[], i:0};
-var fcEl = document.getElementById("fc");
-
-function buildFcList(){
-  fcState.list = WORDS.filter(function(d){ return fcState.lv === "all" || d.lv === +fcState.lv; });
-  fcState.i = 0;
-  paintFc();
-}
-function paintFc(){
-  var d = fcState.list[fcState.i];
-  if(!d) return;
-  document.getElementById("fcW").textContent = d.w;
-  document.getElementById("fcP").textContent = d.p;
-  document.getElementById("fcO").textContent = d.o + "  ·  " + (d.lv === 4 ? "CET-4" : "CET-6");
-  document.getElementById("fcM").textContent = d.m;
-  var stem = d.e.slice(0, Math.max(3, d.w.length - 2));
-  var ex = d.e.split(stem).join("<b>" + stem + "</b>");
-  document.getElementById("fcE").innerHTML = ex;
-  document.getElementById("fcCount").textContent = (fcState.i + 1) + " / " + fcState.list.length;
-  document.getElementById("fcBar").style.width = ((fcState.i + 1) / fcState.list.length * 100) + "%";
-  fcEl.classList.remove("flip");
-}
-if(fcEl){
-  fcEl.addEventListener("click", function(){ fcEl.classList.toggle("flip"); });
-  document.getElementById("fcNext").addEventListener("click", function(e){
-    e.stopPropagation();
-    fcState.i = (fcState.i + 1) % fcState.list.length; paintFc();
-  });
-  document.getElementById("fcPrev").addEventListener("click", function(e){
-    e.stopPropagation();
-    fcState.i = (fcState.i - 1 + fcState.list.length) % fcState.list.length; paintFc();
-  });
-  document.getElementById("fcFlip").addEventListener("click", function(e){
-    e.stopPropagation(); fcEl.classList.toggle("flip");
-  });
-  document.getElementById("fcShuffle").addEventListener("click", function(e){
-    e.stopPropagation();
-    for(var i=fcState.list.length-1;i>0;i--){
-      var j = Math.floor(Math.random()*(i+1));
-      var t = fcState.list[i]; fcState.list[i] = fcState.list[j]; fcState.list[j] = t;
-    }
-    fcState.i = 0; paintFc();
-  });
-  var fcSeg = document.getElementById("fcSeg");
-  fcSeg.addEventListener("click", function(e){
-    var b = e.target.closest("button"); if(!b) return;
-    var btns = fcSeg.querySelectorAll("button");
-    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
-    b.classList.add("on");
-    fcState.lv = b.getAttribute("data-lv");
-    buildFcList();
-  });
-  buildFcList();
-}
-
-/* ================= 自测 ================= */
-var quizState = {picked:{}, done:false};
-var quizBox = document.getElementById("quizBox");
-if(quizBox){
-  var html = "";
-  QUIZ.forEach(function(item, qi){
-    html += "<div class='q'><div class='q-t'><i>" + (qi+1) + ".</i>" + esc(item.q) + "</div><div class='opts'>";
-    item.o.forEach(function(op, oi){
-      html += "<button class='opt' data-q='" + qi + "' data-o='" + oi + "'>" + String.fromCharCode(65+oi) + ". " + esc(op) + "</button>";
-    });
-    html += "</div><div class='exp' id='exp" + qi + "'>" + esc(item.e) + "</div></div>";
-  });
-  quizBox.innerHTML = html;
-
-  quizBox.addEventListener("click", function(e){
-    var b = e.target.closest(".opt");
-    if(!b || quizState.done) return;
-    var qi = +b.getAttribute("data-q");
-    quizState.picked[qi] = +b.getAttribute("data-o");
-    var group = b.parentNode.querySelectorAll(".opt");
-    for(var i=0;i<group.length;i++) group[i].classList.remove("sel");
-    b.classList.add("sel");
-    var n = Object.keys(quizState.picked).length;
-    document.getElementById("answered").textContent = n;
-    document.getElementById("quizBar").style.width = (n / QUIZ.length * 100) + "%";
-  });
-
-  document.getElementById("submitQuiz").addEventListener("click", function(){
-    if(quizState.done) return;
-    var score = 0;
-    QUIZ.forEach(function(item, qi){
-      var opts = quizBox.querySelectorAll(".opt[data-q='" + qi + "']");
-      for(var i=0;i<opts.length;i++){
-        var oi = +opts[i].getAttribute("data-o");
-        opts[i].classList.remove("sel");
-        if(oi === item.a) opts[i].classList.add("ok");
-        if(quizState.picked[qi] === oi && oi !== item.a) opts[i].classList.add("no");
-      }
-      document.getElementById("exp" + qi).classList.add("show");
-      if(quizState.picked[qi] === item.a) score++;
-    });
-    quizState.done = true;
-    document.getElementById("scoreNum").textContent = score + " / " + QUIZ.length;
-    var tip = score >= 15 ? "基础扎实，可以进入真题限时训练。" : (score >= 10 ? "有一定基础，建议按错题类型专项补漏。" : "基础较薄弱，先过一遍词汇闪卡与语法七讲。");
-    document.getElementById("scoreTip").textContent = tip;
-    document.getElementById("result").style.display = "block";
-    document.getElementById("answered").textContent = Object.keys(quizState.picked).length;
-  });
-
-  document.getElementById("resetQuiz").addEventListener("click", function(){
-    quizState = {picked:{}, done:false};
-    var all = quizBox.querySelectorAll(".opt");
-    for(var i=0;i<all.length;i++) all[i].className = "opt";
-    var exps = quizBox.querySelectorAll(".exp");
-    for(var j=0;j<exps.length;j++) exps[j].classList.remove("show");
-    document.getElementById("result").style.display = "none";
-    document.getElementById("answered").textContent = "0";
-    document.getElementById("quizBar").style.width = "0%";
-    window.scrollTo({top:0,behavior:"smooth"});
-  });
-}
-
-/* ================= 实时翻译 ================= */
+/* ===== 数据：翻译词块 ===== */
 var PH = [
   ["春节","the Spring Festival","culture"],
   ["中秋节","the Mid-Autumn Festival","culture"],
@@ -1108,7 +876,7 @@ var PH = [
   ["风水","feng shui","culture"],
   ["团圆","reunion","culture"],
   ["传统节日","traditional festivals","culture"],
-;
+  ["两千多年历史","a history of over 2,000 years","culture"],
   ["高铁","high-speed rail","society"],
   ["移动支付","mobile payment","society"],
   ["扫码支付","scan to pay","society"],
@@ -1152,7 +920,6 @@ var PH = [
   ["就业机会","job opportunities","society"],
   ["消费水平","consumption level","society"],
   ["人口","population","society"],
-;
   ["人工智能","artificial intelligence","tech"],
   ["大数据","big data","tech"],
   ["云计算","cloud computing","tech"],
@@ -1173,7 +940,6 @@ var PH = [
   ["数字经济","the digital economy","tech"],
   ["信息技术","information technology","tech"],
   ["科技成果","scientific achievements","tech"],
-;
   ["随着发展","with the development of","pattern"],
   ["随着","with","pattern"],
   ["近年来","in recent years","pattern"],
@@ -1222,7 +988,6 @@ var PH = [
   ["人","people","pattern"],
   ["已有","has","pattern"],
   ["已","has","pattern"],
-  ["两千多年历史","a history of over 2,000 years","culture"],
   ["习惯","be used to","pattern"],
   ["扫码付款","pay by scanning a QR code","pattern"],
   ["付款","make a payment","pattern"],
@@ -1255,22 +1020,185 @@ var PH = [
   ["最","most","pattern"]
 ];
 
+/* ===== 工具 ===== */
 var SKIPCH = "的了着呢吧啊们";
-var PUNC_CN2EN = {"，":",","。":".","！":"!","？":"?","；":";","：":":","、":",","“":"\"","”":"\"","‘":"'","’":"'","（":"(","）":")","《":"\"","》":"\"","—":"-","…":"..."};
-var PUNC_EN2CN = {",":"，",".":"。","!":"！","?":"？",";":"；",":":"：","\"":"“","(":"（",")":"）"};
-
-var PHDICT = {}, PHMAX = 1;
-var ENPHMAP = {}, ENMAX = 1;
-PH.forEach(function(r){
-  PHDICT[r[0]] = r[1];
-  if(r[0].length > PHMAX) PHMAX = r[0].length;
-  var n = r[1].split(/\s+/).length;
-  var key = r[1].toLowerCase().replace(/\s+/g," ");
-  if(!ENPHMAP[key]) ENPHMAP[key] = r[0];
-  if(n > ENMAX) ENMAX = n;
-});
+var PUNC_CN2EN = {"，":",","。":".","！":"!","？":"?","；":";","：":":","、":",","“":"\"","”":"\"","‘":"'","’":"'","（":"(","）":")","—":"-","…":"..."};
+var PUNC_EN2CN = {",":"，",".":"。","!":"！","?":"？",";":"；",":":"：","(":"（",")":"）"};
+var PHDICT = {}, PHMAX = 1, ENPHMAP = {}, ENMAX = 1;
 var ENWORD = {};
-WORDS.forEach(function(w){ ENWORD[w.w.toLowerCase()] = {zh:w.m, p:w.p}; });
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function hi(text,kw){
+  if(!kw) return esc(text);
+  var idx = text.toLowerCase().indexOf(kw.toLowerCase());
+  if(idx < 0) return esc(text);
+  return esc(text.slice(0,idx)) + "<mark>" + esc(text.slice(idx, idx+kw.length)) + "</mark>" + esc(text.slice(idx+kw.length));
+}
+
+/* ===== 视图切换 ===== */
+function goView(){
+  var id = (location.hash || "#home").replace("#","");
+  var target = document.getElementById("view-" + id);
+  if(!target){ id = "home"; target = document.getElementById("view-home"); }
+  var views = document.querySelectorAll(".view");
+  for(var i=0;i<views.length;i++) views[i].classList.remove("on");
+  target.classList.add("on");
+  var links = document.querySelectorAll("[data-nav]");
+  for(var j=0;j<links.length;j++) links[j].classList.toggle("on", links[j].getAttribute("data-nav") === id);
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",goView);
+goView();
+
+/* ===== 词表 ===== */
+function renderTable(tbodyId, lv, kw){
+  var tb = document.getElementById(tbodyId);
+  if(!tb) return;
+  var rows = "";
+  for(var i=0;i<WORDS.length;i++){
+    var d = WORDS[i];
+    if(lv && d.lv !== lv) continue;
+    if(kw && (d.w + d.m).toLowerCase().indexOf(kw.toLowerCase()) < 0) continue;
+    rows += "<tr><td class='wd'>" + hi(d.w,kw) + "</td><td class='phon'>" + d.p + "</td><td>" + d.o + "</td><td>" + hi(d.m,kw) + "<br><span class='phon'>" + esc(d.e) + "</span></td></tr>";
+  }
+  tb.innerHTML = rows || "<tr><td colspan='4' class='muted'>没有匹配的词条</td></tr>";
+}
+renderTable("tbl4", 4, "");
+renderTable("tbl6", 6, "");
+
+var q4 = document.getElementById("q4");
+if(q4) q4.addEventListener("input", function(){ renderTable("tbl4", 4, this.value.trim()); });
+var q6 = document.getElementById("q6");
+if(q6) q6.addEventListener("input", function(){ renderTable("tbl6", 6, this.value.trim()); });
+
+var seg4 = document.getElementById("seg4");
+if(seg4){
+  seg4.addEventListener("click", function(e){
+    var b = e.target.closest("button");
+    if(!b) return;
+    var btns = seg4.querySelectorAll("button");
+    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+    b.classList.add("on");
+    renderTable("tbl4", +b.getAttribute("data-lv"), (q4.value || "").trim());
+  });
+}
+
+/* ===== 闪卡 ===== */
+var fcState = {lv:"all", list:[], i:0};
+var fcEl = document.getElementById("fc");
+function buildFcList(){
+  fcState.list = WORDS.filter(function(d){ return fcState.lv === "all" || d.lv === +fcState.lv; });
+  fcState.i = 0;
+  paintFc();
+}
+function paintFc(){
+  var d = fcState.list[fcState.i];
+  if(!d) return;
+  document.getElementById("fcW").textContent = d.w;
+  document.getElementById("fcP").textContent = d.p;
+  document.getElementById("fcO").textContent = d.o + "  ·  " + (d.lv === 4 ? "CET-4" : "CET-6");
+  document.getElementById("fcM").textContent = d.m;
+  var stem = d.e.slice(0, Math.max(3, d.w.length - 2));
+  document.getElementById("fcE").innerHTML = d.e.split(stem).join("<b>" + stem + "</b>");
+  document.getElementById("fcCount").textContent = (fcState.i + 1) + " / " + fcState.list.length;
+  document.getElementById("fcBar").style.width = ((fcState.i + 1) / fcState.list.length * 100) + "%";
+  fcEl.classList.remove("flip");
+}
+if(fcEl){
+  fcEl.addEventListener("click", function(){ fcEl.classList.toggle("flip"); });
+  document.getElementById("fcNext").addEventListener("click", function(e){ e.stopPropagation(); fcState.i = (fcState.i + 1) % fcState.list.length; paintFc(); });
+  document.getElementById("fcPrev").addEventListener("click", function(e){ e.stopPropagation(); fcState.i = (fcState.i - 1 + fcState.list.length) % fcState.list.length; paintFc(); });
+  document.getElementById("fcFlip").addEventListener("click", function(e){ e.stopPropagation(); fcEl.classList.toggle("flip"); });
+  document.getElementById("fcShuffle").addEventListener("click", function(e){
+    e.stopPropagation();
+    for(var i=fcState.list.length-1;i>0;i--){
+      var j = Math.floor(Math.random()*(i+1));
+      var t = fcState.list[i]; fcState.list[i] = fcState.list[j]; fcState.list[j] = t;
+    }
+    fcState.i = 0; paintFc();
+  });
+  var fcSeg = document.getElementById("fcSeg");
+  fcSeg.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var btns = fcSeg.querySelectorAll("button");
+    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+    b.classList.add("on");
+    fcState.lv = b.getAttribute("data-lv");
+    buildFcList();
+  });
+  buildFcList();
+}
+
+/* ===== 自测 ===== */
+var quizState = {picked:{}, done:false};
+var quizBox = document.getElementById("quizBox");
+if(quizBox){
+  var qhtml = "";
+  QUIZ.forEach(function(item, qi){
+    qhtml += "<div class='q'><div class='q-t'><i>" + (qi+1) + ".</i>" + esc(item.q) + "</div><div class='opts'>";
+    item.o.forEach(function(op, oi){
+      qhtml += "<button class='opt' data-q='" + qi + "' data-o='" + oi + "'>" + String.fromCharCode(65+oi) + ". " + esc(op) + "</button>";
+    });
+    qhtml += "</div><div class='exp' id='exp" + qi + "'>" + esc(item.e) + "</div></div>";
+  });
+  quizBox.innerHTML = qhtml;
+  quizBox.addEventListener("click", function(e){
+    var b = e.target.closest(".opt");
+    if(!b || quizState.done) return;
+    var qi = +b.getAttribute("data-q");
+    quizState.picked[qi] = +b.getAttribute("data-o");
+    var group = b.parentNode.querySelectorAll(".opt");
+    for(var i=0;i<group.length;i++) group[i].classList.remove("sel");
+    b.classList.add("sel");
+    var n = Object.keys(quizState.picked).length;
+    document.getElementById("answered").textContent = n;
+    document.getElementById("quizBar").style.width = (n / QUIZ.length * 100) + "%";
+  });
+  document.getElementById("submitQuiz").addEventListener("click", function(){
+    if(quizState.done) return;
+    var score = 0;
+    QUIZ.forEach(function(item, qi){
+      var opts = quizBox.querySelectorAll(".opt[data-q='" + qi + "']");
+      for(var i=0;i<opts.length;i++){
+        var oi = +opts[i].getAttribute("data-o");
+        opts[i].classList.remove("sel");
+        if(oi === item.a) opts[i].classList.add("ok");
+        if(quizState.picked[qi] === oi && oi !== item.a) opts[i].classList.add("no");
+      }
+      document.getElementById("exp" + qi).classList.add("show");
+      if(quizState.picked[qi] === item.a) score++;
+    });
+    quizState.done = true;
+    document.getElementById("scoreNum").textContent = score + " / " + QUIZ.length;
+    document.getElementById("scoreTip").textContent = score >= 15 ? "基础扎实，可以进入真题限时训练。" : (score >= 10 ? "有一定基础，建议按错题类型专项补漏。" : "基础较薄弱，先过一遍词汇闪卡与语法七讲。");
+    document.getElementById("result").style.display = "block";
+    document.getElementById("answered").textContent = Object.keys(quizState.picked).length;
+  });
+  document.getElementById("resetQuiz").addEventListener("click", function(){
+    quizState = {picked:{}, done:false};
+    var all = quizBox.querySelectorAll(".opt");
+    for(var i=0;i<all.length;i++) all[i].className = "opt";
+    var exps = quizBox.querySelectorAll(".exp");
+    for(var j=0;j<exps.length;j++) exps[j].classList.remove("show");
+    document.getElementById("result").style.display = "none";
+    document.getElementById("answered").textContent = "0";
+    document.getElementById("quizBar").style.width = "0%";
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
+
+/* ===== 实时翻译 ===== */
+function initIndex(){
+  PH.forEach(function(r){
+    PHDICT[r[0]] = r[1];
+    if(r[0].length > PHMAX) PHMAX = r[0].length;
+    var n = r[1].split(/\s+/).length;
+    var key = r[1].toLowerCase().replace(/\s+/g," ");
+    if(!ENPHMAP[key]) ENPHMAP[key] = r[0];
+    if(n > ENMAX) ENMAX = n;
+  });
+  WORDS.forEach(function(w){ ENWORD[w.w.toLowerCase()] = {zh:w.m, p:w.p}; });
+}
+initIndex();
 
 function trAnalyzeCN(text){
   var blocks = [], buf = "", i = 0, total = 0, matched = 0;
@@ -1278,7 +1206,7 @@ function trAnalyzeCN(text){
   while(i < text.length){
     var ch = text.charAt(i);
     if(PUNC_CN2EN[ch] !== undefined){ flush(); blocks.push({t:"p", s:PUNC_CN2EN[ch]}); i++; continue; }
-    if(ch === " " || ch === "\t" || ch === "\n"){ flush(); if(blocks.length && blocks[blocks.length-1].t === "p" && blocks[blocks.length-1].s === " "){} else blocks.push({t:"p", s:" "}); i++; continue; }
+    if(ch === " " || ch === "\t" || ch === "\n"){ flush(); blocks.push({t:"p", s:" "}); i++; continue; }
     if(SKIPCH.indexOf(ch) >= 0){ flush(); i++; continue; }
     var hit = null;
     for(var L = Math.min(PHMAX, text.length - i); L >= 1; L--){
@@ -1302,9 +1230,8 @@ function trCNString(blocks, html){
     }
     if(s && !/\s$/.test(s) && !/[(\-]$/.test(s)) s += " ";
     if(html){
-      var cls = b.t === "k" ? "k" : "u";
       var txt = b.t === "k" ? b.en : "[" + b.zh + "]";
-      s += "<span class='" + cls + "' title='" + esc(b.zh) + "'>" + esc(txt) + "</span>";
+      s += "<span class='" + (b.t === "k" ? "k" : "u") + "' title='" + esc(b.zh) + "'>" + esc(txt) + "</span>";
     } else {
       s += b.t === "k" ? b.en : "[" + b.zh + "]";
     }
@@ -1363,11 +1290,8 @@ function trENString(blocks, html){
   var s = "";
   blocks.forEach(function(b){
     if(b.t === "p"){ s += b.s; return; }
-    if(b.t === "k"){
-      s += html ? "<span class='k' title='" + esc(b.en) + "'>" + esc(b.zh) + "</span>" : b.zh;
-    } else {
-      s += html ? "<span class='x' title='词库未收录'>" + esc(b.en) + "</span> " : b.en + " ";
-    }
+    if(b.t === "k") s += html ? "<span class='k' title='" + esc(b.en) + "'>" + esc(b.zh) + "</span>" : b.zh;
+    else s += html ? "<span class='x' title='词库未收录'>" + esc(b.en) + "</span> " : b.en + " ";
   });
   return s.trim();
 }
@@ -1389,7 +1313,6 @@ function trRun(){
   }
   var dir = trMode === "auto" ? (/[\u4e00-\u9fa5]/.test(text) ? "cn" : "en") : trMode;
   document.getElementById("trDir").textContent = dir === "cn" ? "中 → 英" : "英 → 中";
-
   if(dir === "cn"){
     var r = trAnalyzeCN(text);
     trOut.innerHTML = trCNString(r.blocks, true);
@@ -1434,9 +1357,7 @@ if(trIn){
     trMode = b.getAttribute("data-dir");
     trRun();
   });
-  document.getElementById("trClear").addEventListener("click", function(){
-    trIn.value = ""; trRun(); trIn.focus();
-  });
+  document.getElementById("trClear").addEventListener("click", function(){ trIn.value = ""; trRun(); trIn.focus(); });
   document.getElementById("trSample").addEventListener("click", function(){
     trIn.value = "近年来，随着移动支付的普及，越来越多的中国人习惯了扫码付款。这种变化不仅为人们的生活提供了便利，也推动了数字经济的发展。";
     trRun();
@@ -1444,7 +1365,6 @@ if(trIn){
   trRun();
 }
 
-/* 词块库 */
 var phCat = "all", phKw = "";
 function renderPh(){
   var box = document.getElementById("phBox");
@@ -1467,9 +1387,7 @@ if(document.getElementById("phBox")){
     phCat = b.getAttribute("data-cat");
     renderPh();
   });
-  document.getElementById("phSearch").addEventListener("input", function(){
-    phKw = this.value.trim(); renderPh();
-  });
+  document.getElementById("phSearch").addEventListener("input", function(){ phKw = this.value.trim(); renderPh(); });
   document.getElementById("phBox").addEventListener("click", function(e){
     var b = e.target.closest(".chipk"); if(!b || !trIn) return;
     var dir = trMode === "auto" ? (/[\u4e00-\u9fa5]/.test(trIn.value) ? "cn" : "en") : trMode;
@@ -1483,7 +1401,7 @@ if(document.getElementById("phBox")){
   });
 }
 
-/* ================= 学习计划打卡 ================= */
+/* ===== 学习计划 ===== */
 var PLAN = [
   "背 50 个新词（闪卡/词表）",
   "复习前一天的 50 个词",
@@ -1500,26 +1418,21 @@ var planList = document.getElementById("planList");
 if(planList){
   var saved = {};
   try{ saved = JSON.parse(localStorage.getItem("cet_plan") || "{}"); }catch(err){ saved = {}; }
-  var html2 = "";
+  var phtml = "";
   PLAN.forEach(function(txt, i){
-    var ck = saved["p" + i] ? "checked" : "";
-    html2 += "<div class='plan-day'><input type='checkbox' id='p" + i + "' " + ck + "><label for='p" + i + "'>" + txt + "</label></div>";
+    phtml += "<div class='plan-day'><input type='checkbox' id='p" + i + "' " + (saved["p" + i] ? "checked" : "") + "><label for='p" + i + "'>" + txt + "</label></div>";
   });
-  planList.innerHTML = html2;
-
+  planList.innerHTML = phtml;
   var refreshPlan = function(){
     var boxes = planList.querySelectorAll("input");
     var n = 0, obj = {};
-    for(var i=0;i<boxes.length;i++){
-      if(boxes[i].checked){ n++; obj["p" + i] = 1; }
-    }
+    for(var i=0;i<boxes.length;i++){ if(boxes[i].checked){ n++; obj["p" + i] = 1; } }
     document.getElementById("planDone").textContent = n;
     document.getElementById("planBar").style.width = (n / PLAN.length * 100) + "%";
     try{ localStorage.setItem("cet_plan", JSON.stringify(obj)); }catch(err){}
   };
   planList.addEventListener("change", refreshPlan);
   refreshPlan();
-
   document.getElementById("planReset").addEventListener("click", function(){
     var boxes = planList.querySelectorAll("input");
     for(var i=0;i<boxes.length;i++) boxes[i].checked = false;
