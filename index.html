@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>四六级备考站 · CET-4 & CET-6 复习资料</title>
-<meta name="description" content="大学英语四级、六级复习资料站：核心词汇、语法考点、写作模板、翻译热词、听力阅读技巧与自测题库。">
+<meta name="description" content="大学英语四级、六级复习资料站：核心词汇、语法考点、写作模板、翻译热词、实时翻译练习、听力阅读技巧与自测题库。">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
 <style>
 :root{
@@ -36,7 +36,6 @@ body{
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,92vw);margin:0 auto}
 
-/* ============ 顶栏 ============ */
 .topbar{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.82);border-bottom:1px solid var(--line)}
 .topbar-in{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;gap:18px;height:66px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.2px;flex:0 0 auto}
@@ -49,7 +48,6 @@ a{color:inherit;text-decoration:none}
 .nav a.on{background:var(--brand);color:#fff;font-weight:500;box-shadow:0 6px 16px rgba(47,75,255,.25)}
 .tb-tag{font-size:12px;color:var(--ink3);border:1px solid var(--line);padding:4px 10px;border-radius:999px;flex:0 0 auto}
 
-/* ============ 通用排版 ============ */
 .view{display:none;padding:34px 0 70px;animation:fade .35s ease}
 .view.on{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -69,7 +67,6 @@ h3{font-size:16.5px;margin:0 0 8px}
 .g4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
 
-/* ============ 首页 Hero ============ */
 .hero{padding:26px 0 6px}
 .hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand),#7b61ff 55%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{margin-top:14px;font-size:16px}
@@ -85,7 +82,6 @@ h3{font-size:16.5px;margin:0 0 8px}
 .stat b{display:block;font-size:23px;font-family:"Noto Serif SC",serif;color:var(--brand-d)}
 .stat span{font-size:12.5px;color:var(--ink3)}
 
-/* 模块入口卡 */
 .entry{display:block;position:relative;overflow:hidden;transition:.25s}
 .entry:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfd8f5}
 .entry .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:19px;margin-bottom:12px;background:var(--brand-l);color:var(--brand-d)}
@@ -93,20 +89,17 @@ h3{font-size:16.5px;margin:0 0 8px}
 .entry .arr{position:absolute;right:20px;top:22px;color:#c3cbe6;font-size:18px;transition:.2s}
 .entry:hover .arr{color:var(--brand);transform:translateX(3px)}
 
-/* 表格 */
 table{width:100%;border-collapse:collapse;font-size:14px;overflow:hidden;border-radius:12px}
 thead th{background:#f2f5fd;color:var(--ink2);font-weight:600;text-align:left;padding:11px 14px;font-size:13px;white-space:nowrap}
 tbody td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tbody tr:hover{background:#fafbff}
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
 
-/* 标签 */
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-l);color:var(--brand-d);font-weight:500;margin-right:6px}
 .chip.m{background:rgba(0,184,148,.12);color:#008768}
 .chip.a{background:rgba(255,159,67,.14);color:#c96a00}
 .chip.r{background:rgba(242,85,122,.12);color:#c32a4f}
 
-/* 词汇 */
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
 .seg{display:inline-flex;background:#eef1f9;border-radius:11px;padding:3px}
 .seg button{border:0;background:transparent;padding:7px 14px;border-radius:9px;font-size:13.5px;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.2s}
@@ -117,7 +110,6 @@ input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,
 mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;padding:0 2px}
 .phon{color:var(--ink3);font-size:12.8px;font-variant-numeric:tabular-nums}
 
-/* 闪卡 */
 .flashcard{perspective:1400px;cursor:pointer;user-select:none;height:320px}
 .fc-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,.2,.2,1)}
 .flashcard.flip .fc-inner{transform:rotateY(180deg)}
@@ -137,7 +129,6 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .progress{height:6px;background:#e8ecf7;border-radius:99px;overflow:hidden;flex:1;min-width:120px}
 .progress i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--mint));border-radius:99px;transition:width .3s}
 
-/* 自测 */
 .q{border-left:3px solid var(--brand-l);padding-left:16px;margin-bottom:22px}
 .q:last-child{margin-bottom:0}
 .q-t{font-weight:500;font-size:15px;margin-bottom:10px}
@@ -152,7 +143,6 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .exp.show{display:block}
 .score{position:sticky;top:80px;z-index:5}
 
-/* 计划 */
 .plan-day{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
 .plan-day:last-child{border-bottom:0}
 .plan-day input{appearance:none;width:20px;height:20px;border:1.6px solid #cdd6ea;border-radius:6px;flex:0 0 auto;margin-top:3px;cursor:pointer;position:relative;transition:.18s}
@@ -161,25 +151,36 @@ mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;paddi
 .plan-day label{font-size:14px;cursor:pointer;color:var(--ink2)}
 .plan-day input:checked + label{color:var(--ink3);text-decoration:line-through}
 
-/* 提示条 */
 .note{border-radius:14px;padding:14px 18px;font-size:14px;background:#f3f7ff;border:1px solid #dde6ff;color:#33456b}
 .note b{color:var(--brand-d)}
 .note.warn{background:#fff8ef;border-color:#ffe3c4;color:#7a4a11}
 .note.good{background:#f1fbf7;border-color:#c9f0e1;color:#0a5c46}
 
-/* 步骤 */
 .steps{counter-reset:s;display:grid;gap:12px}
 .step{display:flex;gap:14px;align-items:flex-start}
 .step::before{counter-increment:s;content:counter(s);flex:0 0 auto;width:26px;height:26px;border-radius:9px;background:var(--brand-l);color:var(--brand-d);display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:2px}
 .step p{margin:0;font-size:14px;color:var(--ink2)}
 .step b{color:var(--ink)}
 
-/* 模板块 */
 .tpl{background:#fbfcff;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;margin-bottom:10px}
 .tpl .en{color:#1a2b4d;font-family:Georgia,"Noto Serif SC",serif;line-height:1.85}
 .tpl .cn{color:var(--ink3);font-size:13px;margin-top:6px}
 
-/* 页脚 */
+/* 实时翻译 */
+textarea{width:100%;min-height:176px;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:15px;font-family:inherit;line-height:1.85;resize:vertical;outline:none;color:var(--ink);background:#fcfdff}
+textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,255,.10)}
+.tr-out{font-size:15.5px;line-height:2.05;background:#fbfcff;border:1px solid var(--line);border-radius:14px;padding:16px;min-height:176px;font-family:Georgia,"Noto Serif SC",serif;word-break:break-word}
+.tr-out .k{background:rgba(47,75,255,.10);border-radius:5px;padding:1px 4px;color:var(--brand-d)}
+.tr-out .u{background:#fff2f5;border-bottom:1px dashed #f0a3b6;color:#b03253;border-radius:5px;padding:1px 4px}
+.tr-out .x{color:var(--ink3)}
+.tr-out .cn{font-family:"Noto Sans SC",sans-serif;line-height:2.1;font-size:15px}
+.chipk{display:inline-block;font-size:13px;padding:6px 11px;border-radius:10px;background:#f4f6fd;border:1px solid var(--line);cursor:pointer;margin:0 6px 8px 0;transition:.18s;font-family:inherit;color:var(--ink)}
+.chipk:hover{border-color:var(--brand);background:var(--brand-l)}
+.chipk b{font-weight:600;color:var(--brand-d)}
+.chipk em{font-style:normal;color:var(--ink3);font-size:12px;margin-left:5px}
+.tr-legend{font-size:12.5px;color:var(--ink3);margin-top:10px}
+.tr-legend i{font-style:normal;display:inline-block;margin-right:12px}
+
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-size:13px;text-align:center;background:#fff}
 @media(max-width:860px){
   .tb-tag{display:none}
@@ -198,6 +199,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
       <a href="#home" data-nav="home" class="on">首页</a>
       <a href="#cet4" data-nav="cet4">四级专区</a>
       <a href="#cet6" data-nav="cet6">六级专区</a>
+      <a href="#translate" data-nav="translate">实时翻译</a>
       <a href="#words" data-nav="words">词汇闪卡</a>
       <a href="#quiz" data-nav="quiz">能力自测</a>
       <a href="#plan" data-nav="plan">学习计划</a>
@@ -213,9 +215,10 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
   <div class="hero">
     <div class="kicker">CET-4 · CET-6</div>
     <h1>四级与六级，<em>一个页面全备齐</em></h1>
-    <p class="lead">核心词汇、语法考点、写作模板、翻译热词、听力阅读技巧与自测题库，按“考试结构 → 分项突破 → 真题演练”的顺序整理。建议先做自测定位，再按薄弱项定向复习。</p>
+    <p class="lead">核心词汇、语法考点、写作模板、翻译热词、实时翻译练习、听力阅读技巧与自测题库，按“考试结构 → 分项突破 → 真题演练”的顺序整理。建议先做自测定位，再按薄弱项定向复习。</p>
     <div class="hero-cta">
       <a href="#words" class="btn btn-p">开始背词 →</a>
+      <a href="#translate" class="btn btn-g">边打边译</a>
       <a href="#quiz" class="btn btn-g">做套自测</a>
       <a href="#plan" class="btn btn-g">看 8 周计划</a>
     </div>
@@ -287,9 +290,10 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
 
   <div class="sec">
     <div class="sec-head"><div><h2>资料分区</h2><p>按需进入，每个板块都可单独使用。</p></div></div>
-    <div class="grid g4">
+    <div class="grid g3">
       <a class="card entry" href="#cet4"><div class="ico">4</div><h3>四级专区</h3><p>核心词汇、语法七讲、写作模板、翻译热词、听力阅读技巧</p><span class="arr">→</span></a>
       <a class="card entry" href="#cet6"><div class="ico" style="background:rgba(0,184,148,.12);color:#00795d">6</div><h3>六级专区</h3><p>进阶词汇、句式升级、议论型作文模板、长难句拆解</p><span class="arr">→</span></a>
+      <a class="card entry" href="#translate"><div class="ico" style="background:rgba(123,97,255,.14);color:#5b3fe0">译</div><h3>实时翻译</h3><p>边打边译：词块级中英对照，实时标出未覆盖片段</p><span class="arr">→</span></a>
       <a class="card entry" href="#words"><div class="ico" style="background:rgba(255,159,67,.14);color:#c96a00">A</div><h3>词汇闪卡</h3><p>88 个核心词条，翻卡记忆、随机抽查、可搜索</p><span class="arr">→</span></a>
       <a class="card entry" href="#quiz"><div class="ico" style="background:rgba(242,85,122,.12);color:#c32a4f">?</div><h3>能力自测</h3><p>18 道词汇与语法题，即时判分并给解析</p><span class="arr">→</span></a>
     </div>
@@ -428,7 +432,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
         </tbody></table></div>
       </div>
     </div>
-    <div class="note" style="margin-top:14px"><b>翻译三步法：</b>① 断句（一个逗号一个意群）→ ② 定主谓（谁做什么）→ ③ 补修饰（定语从句、分词短语、介词短语）。遇到不会的词，用上位词替换，例如“刺绣”不会写就写 <i>a traditional handicraft</i>，句子通顺比单词精确更重要。</div>
+    <div class="note" style="margin-top:14px"><b>翻译三步法：</b>① 断句（一个逗号一个意群）→ ② 定主谓（谁做什么）→ ③ 补修饰（定语从句、分词短语、介词短语）。遇到不会的词，用上位词替换，例如“刺绣”不会写就写 <i>a traditional handicraft</i>，句子通顺比单词精确更重要。也可以用“实时翻译”页边打边核对词块。</div>
   </div>
 
   <div class="sec">
@@ -565,6 +569,59 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-si
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ================= 实时翻译 ================= -->
+<section class="view" id="view-translate">
+  <div class="kicker">Live translate</div>
+  <h1>实时翻译练习</h1>
+  <p class="lead">边打边译：左边输入中文句子，右边立刻给出<b>词块级英文参考</b>并标出未收录片段；输入英文则反向查中文释义。词库离线内置（190 个翻译词块 + 88 个核心词），不联网、不上传，适合考场上“先想词块再拼句”的训练方式。</p>
+
+  <div class="sec" style="margin-top:26px">
+    <div class="grid g2" style="align-items:start">
+      <div class="card">
+        <div class="tools" style="margin-bottom:12px">
+          <div class="seg" id="trSeg">
+            <button class="on" data-dir="auto">自动识别</button>
+            <button data-dir="cn">中 → 英</button>
+            <button data-dir="en">英 → 中</button>
+          </div>
+          <button class="btn btn-g" id="trSample">载入示例</button>
+          <button class="btn btn-g" id="trClear">清空</button>
+        </div>
+        <textarea id="trIn" spellcheck="false" placeholder="例：近年来，随着移动支付的普及，越来越多的中国人习惯了扫码付款。"></textarea>
+        <div class="fc-bar" style="margin-top:12px">
+          <span class="fc-count" id="trStat">0 字 · 0 个词块</span>
+          <div class="progress"><i id="trBar" style="width:0%"></i></div>
+          <span class="fc-count" id="trCov">覆盖 0%</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px">参考译法 <span class="muted" id="trDir" style="font-weight:400">中 → 英</span></h3>
+        <div class="tr-out" id="trOut"><span class="muted">在左侧输入内容，这里会实时生成。</span></div>
+        <div class="tr-legend">
+          <i>蓝色 = 已匹配词块</i>
+          <i>红色 = 词库未收录，考场上换成简单说法</i>
+        </div>
+        <div class="note" id="trTip" style="margin-top:12px;display:none"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>翻译词块库</h2><p>点任意词块即追加到输入框，适合练习“把中文段落拆成词块再拼装”。</p></div></div>
+    <div class="tools">
+      <div class="seg" id="phSeg">
+        <button class="on" data-cat="all">全部</button>
+        <button data-cat="culture">传统文化</button>
+        <button data-cat="society">社会民生</button>
+        <button data-cat="tech">科技教育</button>
+        <button data-cat="pattern">万能句式</button>
+      </div>
+      <input type="search" id="phSearch" placeholder="搜索词块，如 春节 / festival / 随着">
+    </div>
+    <div class="card" id="phBox" style="padding:18px"></div>
   </div>
 </section>
 
@@ -998,6 +1055,431 @@ if(quizBox){
     document.getElementById("answered").textContent = "0";
     document.getElementById("quizBar").style.width = "0%";
     window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
+
+/* ================= 实时翻译 ================= */
+var PH = [
+  ["春节","the Spring Festival","culture"],
+  ["中秋节","the Mid-Autumn Festival","culture"],
+  ["端午节","the Dragon Boat Festival","culture"],
+  ["元宵节","the Lantern Festival","culture"],
+  ["清明节","the Qingming Festival","culture"],
+  ["除夕","Chinese New Year's Eve","culture"],
+  ["团圆饭","family reunion dinner","culture"],
+  ["压岁钱","lucky money","culture"],
+  ["红包","red envelope","culture"],
+  ["放鞭炮","set off firecrackers","culture"],
+  ["赏月","admire the moon","culture"],
+  ["月饼","mooncakes","culture"],
+  ["赛龙舟","dragon boat racing","culture"],
+  ["拜年","pay New Year calls","culture"],
+  ["猜灯谜","guess lantern riddles","culture"],
+  ["扫墓","sweep the tombs","culture"],
+  ["书法","calligraphy","culture"],
+  ["国画","traditional Chinese painting","culture"],
+  ["京剧","Peking Opera","culture"],
+  ["剪纸","paper-cutting","culture"],
+  ["皮影戏","shadow puppetry","culture"],
+  ["刺绣","embroidery","culture"],
+  ["瓷器","porcelain","culture"],
+  ["丝绸","silk","culture"],
+  ["长城","the Great Wall","culture"],
+  ["故宫","the Palace Museum","culture"],
+  ["兵马俑","the Terracotta Warriors","culture"],
+  ["丝绸之路","the Silk Road","culture"],
+  ["四大发明","the four great inventions","culture"],
+  ["中医","traditional Chinese medicine","culture"],
+  ["针灸","acupuncture","culture"],
+  ["太极","Tai Chi","culture"],
+  ["功夫","kung fu","culture"],
+  ["二十四节气","the 24 solar terms","culture"],
+  ["农历","the lunar calendar","culture"],
+  ["孝道","filial piety","culture"],
+  ["儒家思想","Confucianism","culture"],
+  ["唐诗","Tang poetry","culture"],
+  ["四大名著","the four great classical novels","culture"],
+  ["非物质文化遗产","intangible cultural heritage","culture"],
+  ["代代相传","pass down from generation to generation","culture"],
+  ["传统文化","traditional culture","culture"],
+  ["民间艺术","folk art","culture"],
+  ["茶文化","tea culture","culture"],
+  ["筷子","chopsticks","culture"],
+  ["风水","feng shui","culture"],
+  ["团圆","reunion","culture"],
+  ["传统节日","traditional festivals","culture"],
+;
+  ["高铁","high-speed rail","society"],
+  ["移动支付","mobile payment","society"],
+  ["扫码支付","scan to pay","society"],
+  ["共享单车","shared bikes","society"],
+  ["共享经济","the sharing economy","society"],
+  ["网上购物","online shopping","society"],
+  ["快递","express delivery","society"],
+  ["外卖","food delivery","society"],
+  ["直播带货","livestreaming commerce","society"],
+  ["乡村振兴","rural revitalization","society"],
+  ["脱贫攻坚","poverty alleviation","society"],
+  ["城镇化","urbanization","society"],
+  ["人口老龄化","population aging","society"],
+  ["就业压力","employment pressure","society"],
+  ["社会保障","social security","society"],
+  ["医疗保险","medical insurance","society"],
+  ["义务教育","compulsory education","society"],
+  ["高考","the college entrance examination","society"],
+  ["碳中和","carbon neutrality","society"],
+  ["碳达峰","carbon peak","society"],
+  ["环境保护","environmental protection","society"],
+  ["可持续发展","sustainable development","society"],
+  ["绿色发展","green development","society"],
+  ["节能减排","energy conservation and emission reduction","society"],
+  ["垃圾分类","waste sorting","society"],
+  ["公共交通","public transportation","society"],
+  ["自驾游","self-driving travel","society"],
+  ["黄金周","the Golden Week","society"],
+  ["旅游景点","tourist attractions","society"],
+  ["文化遗产","cultural heritage","society"],
+  ["经济发展","economic development","society"],
+  ["生活水平","living standards","society"],
+  ["改革开放","reform and opening-up","society"],
+  ["交通拥堵","traffic congestion","society"],
+  ["空气质量","air quality","society"],
+  ["智能手机","smartphones","society"],
+  ["新能源","new energy","society"],
+  ["幸福感","sense of happiness","society"],
+  ["生活方式","lifestyle","society"],
+  ["城市化进程","the process of urbanization","society"],
+  ["就业机会","job opportunities","society"],
+  ["消费水平","consumption level","society"],
+  ["人口","population","society"],
+;
+  ["人工智能","artificial intelligence","tech"],
+  ["大数据","big data","tech"],
+  ["云计算","cloud computing","tech"],
+  ["5G 网络","5G networks","tech"],
+  ["航天事业","the space program","tech"],
+  ["载人航天","manned spaceflight","tech"],
+  ["探月工程","the lunar exploration program","tech"],
+  ["新能源汽车","new energy vehicles","tech"],
+  ["在线教育","online education","tech"],
+  ["远程办公","remote work","tech"],
+  ["数字化转型","digital transformation","tech"],
+  ["科学研究","scientific research","tech"],
+  ["技术创新","technological innovation","tech"],
+  ["知识产权","intellectual property","tech"],
+  ["终身学习","lifelong learning","tech"],
+  ["互联网","the Internet","tech"],
+  ["智能设备","smart devices","tech"],
+  ["数字经济","the digital economy","tech"],
+  ["信息技术","information technology","tech"],
+  ["科技成果","scientific achievements","tech"],
+;
+  ["随着发展","with the development of","pattern"],
+  ["随着","with","pattern"],
+  ["近年来","in recent years","pattern"],
+  ["目前","at present","pattern"],
+  ["越来越","more and more","pattern"],
+  ["越来越多","more and more","pattern"],
+  ["发挥着重要作用","play an important role in","pattern"],
+  ["提供了便利","provide convenience for","pattern"],
+  ["使得","make","pattern"],
+  ["成为","become","pattern"],
+  ["不仅……而且","not only ... but also","pattern"],
+  ["一方面","on the one hand","pattern"],
+  ["另一方面","on the other hand","pattern"],
+  ["据估计","it is estimated that","pattern"],
+  ["据统计","statistics show that","pattern"],
+  ["受到欢迎","be popular with","pattern"],
+  ["广泛关注","widespread attention","pattern"],
+  ["做出贡献","make contributions to","pattern"],
+  ["有助于","be conducive to","pattern"],
+  ["关键作用","a key role","pattern"],
+  ["需要注意的是","it should be noted that","pattern"],
+  ["在中国","in China","pattern"],
+  ["此外","in addition","pattern"],
+  ["因此","therefore","pattern"],
+  ["然而","however","pattern"],
+  ["例如","for example","pattern"],
+  ["总之","in conclusion","pattern"],
+  ["与此同时","at the same time","pattern"],
+  ["由于","due to","pattern"],
+  ["为了","in order to","pattern"],
+  ["通过","through","pattern"],
+  ["已经","has already","pattern"],
+  ["正在","is","pattern"],
+  ["可以","can","pattern"],
+  ["许多","many","pattern"],
+  ["一些","some","pattern"],
+  ["人们","people","pattern"],
+  ["中国人","Chinese people","pattern"],
+  ["中国","China","pattern"],
+  ["生活","life","pattern"],
+  ["不仅","not only","pattern"],
+  ["而且","but also","pattern"],
+  ["为","for","pattern"],
+  ["这种","this kind of","pattern"],
+  ["的人","people","pattern"],
+  ["人","people","pattern"],
+  ["已有","has","pattern"],
+  ["已","has","pattern"],
+  ["两千多年历史","a history of over 2,000 years","culture"],
+  ["习惯","be used to","pattern"],
+  ["扫码付款","pay by scanning a QR code","pattern"],
+  ["付款","make a payment","pattern"],
+  ["方便","convenient","pattern"],
+  ["方便了","make it easier for","pattern"],
+  ["家庭","family","pattern"],
+  ["重要","important","pattern"],
+  ["重视","attach importance to","pattern"],
+  ["普及","become widespread","pattern"],
+  ["变化","change","pattern"],
+  ["发展","development","pattern"],
+  ["提高","improve","pattern"],
+  ["推动","promote","pattern"],
+  ["影响","influence","pattern"],
+  ["选择","choose","pattern"],
+  ["需要","need","pattern"],
+  ["认为","believe","pattern"],
+  ["表示","show","pattern"],
+  ["是","is","pattern"],
+  ["有","has","pattern"],
+  ["在","in","pattern"],
+  ["和","and","pattern"],
+  ["也","also","pattern"],
+  ["都","all","pattern"],
+  ["这","this","pattern"],
+  ["我们","we","pattern"],
+  ["他们","they","pattern"],
+  ["很","very","pattern"],
+  ["更","more","pattern"],
+  ["最","most","pattern"]
+];
+
+var SKIPCH = "的了着呢吧啊们";
+var PUNC_CN2EN = {"，":",","。":".","！":"!","？":"?","；":";","：":":","、":",","“":"\"","”":"\"","‘":"'","’":"'","（":"(","）":")","《":"\"","》":"\"","—":"-","…":"..."};
+var PUNC_EN2CN = {",":"，",".":"。","!":"！","?":"？",";":"；",":":"：","\"":"“","(":"（",")":"）"};
+
+var PHDICT = {}, PHMAX = 1;
+var ENPHMAP = {}, ENMAX = 1;
+PH.forEach(function(r){
+  PHDICT[r[0]] = r[1];
+  if(r[0].length > PHMAX) PHMAX = r[0].length;
+  var n = r[1].split(/\s+/).length;
+  var key = r[1].toLowerCase().replace(/\s+/g," ");
+  if(!ENPHMAP[key]) ENPHMAP[key] = r[0];
+  if(n > ENMAX) ENMAX = n;
+});
+var ENWORD = {};
+WORDS.forEach(function(w){ ENWORD[w.w.toLowerCase()] = {zh:w.m, p:w.p}; });
+
+function trAnalyzeCN(text){
+  var blocks = [], buf = "", i = 0, total = 0, matched = 0;
+  function flush(){ if(buf){ blocks.push({t:"u", zh:buf}); buf = ""; } }
+  while(i < text.length){
+    var ch = text.charAt(i);
+    if(PUNC_CN2EN[ch] !== undefined){ flush(); blocks.push({t:"p", s:PUNC_CN2EN[ch]}); i++; continue; }
+    if(ch === " " || ch === "\t" || ch === "\n"){ flush(); if(blocks.length && blocks[blocks.length-1].t === "p" && blocks[blocks.length-1].s === " "){} else blocks.push({t:"p", s:" "}); i++; continue; }
+    if(SKIPCH.indexOf(ch) >= 0){ flush(); i++; continue; }
+    var hit = null;
+    for(var L = Math.min(PHMAX, text.length - i); L >= 1; L--){
+      var sub = text.substr(i, L);
+      if(PHDICT[sub]){ hit = sub; break; }
+    }
+    if(hit){ flush(); blocks.push({t:"k", zh:hit, en:PHDICT[hit]}); matched += hit.length; total += hit.length; i += hit.length; }
+    else { buf += ch; total++; i++; }
+  }
+  flush();
+  return {blocks:blocks, total:total, matched:matched};
+}
+
+function trCNString(blocks, html){
+  var s = "";
+  blocks.forEach(function(b){
+    if(b.t === "p"){
+      if(b.s === " ") s = s.replace(/\s+$/,"") + " ";
+      else s += b.s;
+      return;
+    }
+    if(s && !/\s$/.test(s) && !/[(\-]$/.test(s)) s += " ";
+    if(html){
+      var cls = b.t === "k" ? "k" : "u";
+      var txt = b.t === "k" ? b.en : "[" + b.zh + "]";
+      s += "<span class='" + cls + "' title='" + esc(b.zh) + "'>" + esc(txt) + "</span>";
+    } else {
+      s += b.t === "k" ? b.en : "[" + b.zh + "]";
+    }
+  });
+  return s.replace(/\s+([,.;:!?])/g,"$1").trim();
+}
+
+function trStem(w){
+  var out = [w];
+  if(/ies$/.test(w)) out.push(w.replace(/ies$/,"y"));
+  if(/es$/.test(w)) out.push(w.replace(/es$/,""));
+  if(/s$/.test(w) && !/ss$/.test(w)) out.push(w.replace(/s$/,""));
+  if(/ing$/.test(w)){ out.push(w.replace(/ing$/,"")); out.push(w.replace(/ing$/,"e")); }
+  if(/ed$/.test(w)){ out.push(w.replace(/ed$/,"")); out.push(w.replace(/ed$/,"e")); }
+  return out;
+}
+
+function trAnalyzeEN(text){
+  var tokens = text.match(/[A-Za-z][A-Za-z'-]*|[^A-Za-z\s]+/g) || [];
+  var out = [], total = 0, matched = 0, i = 0;
+  while(i < tokens.length){
+    var tk = tokens[i];
+    if(!/^[A-Za-z]/.test(tk)){
+      var s = "";
+      for(var c=0;c<tk.length;c++){
+        var ch = tk.charAt(c);
+        if(PUNC_EN2CN[ch] !== undefined) s += PUNC_EN2CN[ch];
+        else if(!/\s/.test(ch)) s += ch;
+      }
+      out.push({t:"p", s:s}); i++; continue;
+    }
+    var hit = null, wl = 0;
+    for(var L = Math.min(ENMAX, tokens.length - i); L >= 1; L--){
+      var words = [], ok = true;
+      for(var k2=0;k2<L;k2++){
+        var w2 = tokens[i+k2];
+        if(!/^[A-Za-z]/.test(w2)){ ok = false; break; }
+        words.push(w2);
+      }
+      if(!ok) continue;
+      var key = words.join(" ").toLowerCase();
+      if(ENPHMAP[key]){ hit = {en:words.join(" "), zh:ENPHMAP[key]}; wl = L; break; }
+    }
+    if(hit){ out.push({t:"k", en:hit.en, zh:hit.zh}); total += wl; matched += wl; i += wl; continue; }
+    var raw = tk.toLowerCase().replace(/[^a-z'-]/g,"");
+    var mean = null, cand = trStem(raw);
+    for(var m=0;m<cand.length;m++){ if(ENWORD[cand[m]]){ mean = ENWORD[cand[m]]; break; } }
+    if(mean){ out.push({t:"k", en:tk, zh:mean.zh}); matched++; }
+    else out.push({t:"x", en:tk});
+    total++; i++;
+  }
+  return {blocks:out, total:total, matched:matched};
+}
+
+function trENString(blocks, html){
+  var s = "";
+  blocks.forEach(function(b){
+    if(b.t === "p"){ s += b.s; return; }
+    if(b.t === "k"){
+      s += html ? "<span class='k' title='" + esc(b.en) + "'>" + esc(b.zh) + "</span>" : b.zh;
+    } else {
+      s += html ? "<span class='x' title='词库未收录'>" + esc(b.en) + "</span> " : b.en + " ";
+    }
+  });
+  return s.trim();
+}
+
+var trMode = "auto";
+var trIn = document.getElementById("trIn");
+var trOut = document.getElementById("trOut");
+
+function trRun(){
+  if(!trIn || !trOut) return;
+  var text = trIn.value;
+  if(!text.trim()){
+    trOut.innerHTML = "<span class='muted'>在左侧输入内容，这里会实时生成。</span>";
+    document.getElementById("trStat").textContent = "0 字 · 0 个词块";
+    document.getElementById("trCov").textContent = "覆盖 0%";
+    document.getElementById("trBar").style.width = "0%";
+    document.getElementById("trTip").style.display = "none";
+    return;
+  }
+  var dir = trMode === "auto" ? (/[\u4e00-\u9fa5]/.test(text) ? "cn" : "en") : trMode;
+  document.getElementById("trDir").textContent = dir === "cn" ? "中 → 英" : "英 → 中";
+
+  if(dir === "cn"){
+    var r = trAnalyzeCN(text);
+    trOut.innerHTML = trCNString(r.blocks, true);
+    var kc = r.blocks.filter(function(b){ return b.t === "k"; }).length;
+    var uc = r.blocks.filter(function(b){ return b.t === "u"; }).length;
+    var cov = r.total ? Math.round(r.matched / r.total * 100) : 0;
+    var plain = trCNString(r.blocks, false);
+    var enWords = plain.split(/\s+/).filter(function(x){ return x; }).length;
+    document.getElementById("trStat").textContent = text.replace(/\s/g,"").length + " 字 · " + kc + " 个词块";
+    document.getElementById("trCov").textContent = "覆盖 " + cov + "%";
+    document.getElementById("trBar").style.width = cov + "%";
+    var tip = "已匹配 " + kc + " 个词块，生成英文参考约 " + enWords + " 词（提示：四级 140–160 汉字 ≈ 90–110 词，六级 180–200 汉字 ≈ 120–150 词）。";
+    if(uc) tip += " 还有 " + uc + " 处红色片段未收录，考场上换用上位词或更简单的说法即可。";
+    var tipEl = document.getElementById("trTip");
+    tipEl.textContent = tip;
+    tipEl.className = "note" + (uc > 2 ? " warn" : " good");
+    tipEl.style.display = "block";
+  } else {
+    var r2 = trAnalyzeEN(text);
+    trOut.innerHTML = "<div class='cn'>" + trENString(r2.blocks, true) + "</div>";
+    var known = r2.blocks.filter(function(b){ return b.t === "k"; }).length;
+    var unk = r2.blocks.filter(function(b){ return b.t === "x"; }).length;
+    var cov2 = r2.total ? Math.round(r2.matched / r2.total * 100) : 0;
+    document.getElementById("trStat").textContent = r2.total + " 词 · " + known + " 个已识别";
+    document.getElementById("trCov").textContent = "覆盖 " + cov2 + "%";
+    document.getElementById("trBar").style.width = cov2 + "%";
+    var tipEl2 = document.getElementById("trTip");
+    tipEl2.textContent = unk ? ("有 " + unk + " 个词词库未收录（灰色显示），可单独查词后补进生词本。") : "全部词条均已在词库中匹配。";
+    tipEl2.className = "note" + (unk > 3 ? " warn" : " good");
+    tipEl2.style.display = "block";
+  }
+}
+
+if(trIn){
+  trIn.addEventListener("input", trRun);
+  var trSeg = document.getElementById("trSeg");
+  trSeg.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var bs = trSeg.querySelectorAll("button");
+    for(var i=0;i<bs.length;i++) bs[i].classList.remove("on");
+    b.classList.add("on");
+    trMode = b.getAttribute("data-dir");
+    trRun();
+  });
+  document.getElementById("trClear").addEventListener("click", function(){
+    trIn.value = ""; trRun(); trIn.focus();
+  });
+  document.getElementById("trSample").addEventListener("click", function(){
+    trIn.value = "近年来，随着移动支付的普及，越来越多的中国人习惯了扫码付款。这种变化不仅为人们的生活提供了便利，也推动了数字经济的发展。";
+    trRun();
+  });
+  trRun();
+}
+
+/* 词块库 */
+var phCat = "all", phKw = "";
+function renderPh(){
+  var box = document.getElementById("phBox");
+  if(!box) return;
+  var out = "";
+  PH.forEach(function(r){
+    if(phCat !== "all" && r[2] !== phCat) return;
+    if(phKw && (r[0] + " " + r[1]).toLowerCase().indexOf(phKw.toLowerCase()) < 0) return;
+    out += "<button class='chipk' data-zh='" + esc(r[0]) + "' data-en='" + esc(r[1]) + "'><b>" + esc(r[0]) + "</b><em>" + esc(r[1]) + "</em></button>";
+  });
+  box.innerHTML = out || "<span class='muted'>没有匹配的词块</span>";
+}
+if(document.getElementById("phBox")){
+  renderPh();
+  document.getElementById("phSeg").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var bs = this.querySelectorAll("button");
+    for(var i=0;i<bs.length;i++) bs[i].classList.remove("on");
+    b.classList.add("on");
+    phCat = b.getAttribute("data-cat");
+    renderPh();
+  });
+  document.getElementById("phSearch").addEventListener("input", function(){
+    phKw = this.value.trim(); renderPh();
+  });
+  document.getElementById("phBox").addEventListener("click", function(e){
+    var b = e.target.closest(".chipk"); if(!b || !trIn) return;
+    var dir = trMode === "auto" ? (/[\u4e00-\u9fa5]/.test(trIn.value) ? "cn" : "en") : trMode;
+    if(!trIn.value && trMode === "auto") dir = "cn";
+    var add = dir === "cn" ? b.getAttribute("data-zh") : b.getAttribute("data-en");
+    var cur = trIn.value;
+    var needSpace = dir === "en" && cur && !/\s$/.test(cur);
+    trIn.value = cur + (needSpace ? " " : "") + add;
+    trRun();
+    trIn.focus();
   });
 }
 
