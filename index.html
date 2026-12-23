@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四六级备考站 · CET-4 & CET-6 复习资料</title>
+<meta name="description" content="大学英语四级、六级复习资料站：核心词汇、语法考点、写作模板、翻译热词、听力阅读技巧与自测题库。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ink:#16202f;
+  --ink2:#5b6a82;
+  --ink3:#8b98ae;
+  --line:#e6eaf4;
+  --brand:#2f4bff;
+  --brand-d:#1c33d6;
+  --brand-l:#eef1ff;
+  --mint:#00b894;
+  --amber:#ff9f43;
+  --rose:#f2557a;
+  --r:18px;
+  --shadow:0 12px 32px rgba(23,39,84,.08);
+  --shadow-s:0 4px 14px rgba(23,39,84,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 500px at 88% -8%,rgba(47,75,255,.10),transparent 62%),
+                   radial-gradient(700px 420px at -5% 8%,rgba(0,184,148,.10),transparent 60%);
+  background-repeat:no-repeat;
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+
+/* ============ 顶栏 ============ */
+.topbar{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.82);border-bottom:1px solid var(--line)}
+.topbar-in{width:min(1120px,92vw);margin:0 auto;display:flex;align-items:center;gap:18px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.2px;flex:0 0 auto}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7c8bff 60%,var(--mint));color:#fff;display:grid;place-items:center;font-family:"Noto Serif SC",serif;font-size:15px;box-shadow:0 6px 16px rgba(47,75,255,.28)}
+.logo span{transform:translateY(-1px)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:8px 13px;border-radius:10px;font-size:14px;color:var(--ink2);white-space:nowrap;transition:.2s}
+.nav a:hover{background:var(--brand-l);color:var(--brand-d)}
+.nav a.on{background:var(--brand);color:#fff;font-weight:500;box-shadow:0 6px 16px rgba(47,75,255,.25)}
+.tb-tag{font-size:12px;color:var(--ink3);border:1px solid var(--line);padding:4px 10px;border-radius:999px;flex:0 0 auto}
+
+/* ============ 通用排版 ============ */
+.view{display:none;padding:34px 0 70px;animation:fade .35s ease}
+.view.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.kicker{font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:8px}
+h1{font-family:"Noto Serif SC",serif;font-size:clamp(28px,4vw,42px);line-height:1.25;letter-spacing:-.5px}
+h2{font-family:"Noto Serif SC",serif;font-size:clamp(21px,2.4vw,26px);margin:0 0 6px;letter-spacing:-.3px}
+h3{font-size:16.5px;margin:0 0 8px}
+.lead{color:var(--ink2);font-size:15.5px;max-width:70ch}
+.muted{color:var(--ink3);font-size:13.5px}
+.sec{margin-top:44px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head p{color:var(--ink2);font-size:14px;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow-s)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+/* ============ 首页 Hero ============ */
+.hero{padding:26px 0 6px}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand),#7b61ff 55%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin-top:14px;font-size:16px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-size:14.5px;font-weight:500;cursor:pointer;border:1px solid transparent;transition:.2s;font-family:inherit}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,75,255,.28)}
+.btn-p:hover{background:var(--brand-d);transform:translateY(-1px)}
+.btn-g{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-s)}
+.btn-g:hover{border-color:#c9d2ee;color:var(--brand-d)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow-s)}
+.stat b{display:block;font-size:23px;font-family:"Noto Serif SC",serif;color:var(--brand-d)}
+.stat span{font-size:12.5px;color:var(--ink3)}
+
+/* 模块入口卡 */
+.entry{display:block;position:relative;overflow:hidden;transition:.25s}
+.entry:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfd8f5}
+.entry .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:19px;margin-bottom:12px;background:var(--brand-l);color:var(--brand-d)}
+.entry p{color:var(--ink2);font-size:13.8px;margin:0}
+.entry .arr{position:absolute;right:20px;top:22px;color:#c3cbe6;font-size:18px;transition:.2s}
+.entry:hover .arr{color:var(--brand);transform:translateX(3px)}
+
+/* 表格 */
+table{width:100%;border-collapse:collapse;font-size:14px;overflow:hidden;border-radius:12px}
+thead th{background:#f2f5fd;color:var(--ink2);font-weight:600;text-align:left;padding:11px 14px;font-size:13px;white-space:nowrap}
+tbody td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:hover{background:#fafbff}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+
+/* 标签 */
+.chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--brand-l);color:var(--brand-d);font-weight:500;margin-right:6px}
+.chip.m{background:rgba(0,184,148,.12);color:#008768}
+.chip.a{background:rgba(255,159,67,.14);color:#c96a00}
+.chip.r{background:rgba(242,85,122,.12);color:#c32a4f}
+
+/* 词汇 */
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.seg{display:inline-flex;background:#eef1f9;border-radius:11px;padding:3px}
+.seg button{border:0;background:transparent;padding:7px 14px;border-radius:9px;font-size:13.5px;color:var(--ink2);cursor:pointer;font-family:inherit;transition:.2s}
+.seg button.on{background:#fff;color:var(--brand-d);font-weight:600;box-shadow:0 2px 8px rgba(23,39,84,.10)}
+input[type=search]{flex:1;min-width:170px;padding:9px 14px;border:1px solid var(--line);border-radius:11px;font-size:14px;font-family:inherit;background:#fff;outline:none;color:var(--ink)}
+input[type=search]:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,75,255,.10)}
+.wd{font-weight:600;color:var(--brand-d)}
+mark{background:rgba(47,75,255,.14);color:var(--brand-d);border-radius:3px;padding:0 2px}
+.phon{color:var(--ink3);font-size:12.8px;font-variant-numeric:tabular-nums}
+
+/* 闪卡 */
+.flashcard{perspective:1400px;cursor:pointer;user-select:none;height:320px}
+.fc-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,.2,.2,1)}
+.flashcard.flip .fc-inner{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.fc-front{background:linear-gradient(160deg,#fff,#f7f9ff)}
+.fc-word{font-family:"Noto Serif SC",serif;font-size:clamp(30px,5vw,44px);letter-spacing:-.5px;word-break:break-word}
+.fc-phon{color:var(--ink3);margin-top:8px;font-size:15px}
+.fc-pos{color:var(--brand);font-size:13px;margin-top:10px;letter-spacing:1px}
+.fc-back{transform:rotateY(180deg);background:linear-gradient(160deg,#20304f,#101a2e);color:#fff;border-color:#20304f}
+.fc-back .mean{font-size:23px;font-weight:600}
+.fc-back .ex{margin-top:14px;font-size:14.5px;color:#b9c6e2;line-height:1.9;max-width:46ch}
+.fc-back .ex b{color:#7fe7c9;font-weight:600}
+.fc-hint{position:absolute;bottom:14px;font-size:12px;color:var(--ink3)}
+.fc-back .fc-hint{color:#6f80a0}
+.fc-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+.fc-count{font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.progress{height:6px;background:#e8ecf7;border-radius:99px;overflow:hidden;flex:1;min-width:120px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--mint));border-radius:99px;transition:width .3s}
+
+/* 自测 */
+.q{border-left:3px solid var(--brand-l);padding-left:16px;margin-bottom:22px}
+.q:last-child{margin-bottom:0}
+.q-t{font-weight:500;font-size:15px;margin-bottom:10px}
+.q-t i{color:var(--brand);font-style:normal;font-weight:700;margin-right:6px}
+.opts{display:grid;gap:8px}
+.opt{border:1px solid var(--line);background:#fff;border-radius:11px;padding:9px 14px;font-size:14px;cursor:pointer;transition:.18s;font-family:inherit;text-align:left;color:var(--ink)}
+.opt:hover{border-color:#c3cef2;background:#fafbff}
+.opt.sel{border-color:var(--brand);background:var(--brand-l);color:var(--brand-d);font-weight:500}
+.opt.ok{border-color:var(--mint);background:rgba(0,184,148,.10);color:#00795d;font-weight:600}
+.opt.no{border-color:var(--rose);background:rgba(242,85,122,.08);color:#c32a4f}
+.exp{margin-top:8px;font-size:13.5px;color:var(--ink2);background:#f7f9ff;border-radius:9px;padding:9px 12px;display:none}
+.exp.show{display:block}
+.score{position:sticky;top:80px;z-index:5}
+
+/* 计划 */
+.plan-day{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px dashed var(--line)}
+.plan-day:last-child{border-bottom:0}
+.plan-day input{appearance:none;width:20px;height:20px;border:1.6px solid #cdd6ea;border-radius:6px;flex:0 0 auto;margin-top:3px;cursor:pointer;position:relative;transition:.18s}
+.plan-day input:checked{background:var(--mint);border-color:var(--mint)}
+.plan-day input:checked::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:13px;display:grid;place-items:center}
+.plan-day label{font-size:14px;cursor:pointer;color:var(--ink2)}
+.plan-day input:checked + label{color:var(--ink3);text-decoration:line-through}
+
+/* 提示条 */
+.note{border-radius:14px;padding:14px 18px;font-size:14px;background:#f3f7ff;border:1px solid #dde6ff;color:#33456b}
+.note b{color:var(--brand-d)}
+.note.warn{background:#fff8ef;border-color:#ffe3c4;color:#7a4a11}
+.note.good{background:#f1fbf7;border-color:#c9f0e1;color:#0a5c46}
+
+/* 步骤 */
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start}
+.step::before{counter-increment:s;content:counter(s);flex:0 0 auto;width:26px;height:26px;border-radius:9px;background:var(--brand-l);color:var(--brand-d);display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:2px}
+.step p{margin:0;font-size:14px;color:var(--ink2)}
+.step b{color:var(--ink)}
+
+/* 模板块 */
+.tpl{background:#fbfcff;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;margin-bottom:10px}
+.tpl .en{color:#1a2b4d;font-family:Georgia,"Noto Serif SC",serif;line-height:1.85}
+.tpl .cn{color:var(--ink3);font-size:13px;margin-top:6px}
+
+/* 页脚 */
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--ink3);font-size:13px;text-align:center;background:#fff}
+@media(max-width:860px){
+  .tb-tag{display:none}
+  .flashcard{height:290px}
+  .fc-bar{gap:8px}
+}
+@media print{.topbar,footer,.hero-cta{display:none}.view{display:block!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a href="#home" class="brand"><span class="logo"><span>CET</span></span> 四六级备考站</a>
+    <nav class="nav">
+      <a href="#home" data-nav="home" class="on">首页</a>
+      <a href="#cet4" data-nav="cet4">四级专区</a>
+      <a href="#cet6" data-nav="cet6">六级专区</a>
+      <a href="#words" data-nav="words">词汇闪卡</a>
+      <a href="#quiz" data-nav="quiz">能力自测</a>
+      <a href="#plan" data-nav="plan">学习计划</a>
+    </nav>
+    <span class="tb-tag">710 分制 · 425 过线</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= 首页 ================= -->
+<section class="view on" id="view-home">
+  <div class="hero">
+    <div class="kicker">CET-4 · CET-6</div>
+    <h1>四级与六级，<em>一个页面全备齐</em></h1>
+    <p class="lead">核心词汇、语法考点、写作模板、翻译热词、听力阅读技巧与自测题库，按“考试结构 → 分项突破 → 真题演练”的顺序整理。建议先做自测定位，再按薄弱项定向复习。</p>
+    <div class="hero-cta">
+      <a href="#words" class="btn btn-p">开始背词 →</a>
+      <a href="#quiz" class="btn btn-g">做套自测</a>
+      <a href="#plan" class="btn btn-g">看 8 周计划</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>710</b><span>总分满分</span></div>
+      <div class="stat"><b>425</b><span>常见“过线”参考分</span></div>
+      <div class="stat"><b>88</b><span>核心词条（四/六级）</span></div>
+      <div class="stat"><b>18</b><span>自测题（词汇+语法）</span></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <div>
+        <h2>考试结构与时间分配</h2>
+        <p>四级与六级均为 710 分制，四模块比例一致，差别在题量、语速与词汇难度。</p>
+      </div>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>模块</th><th>四级</th><th>六级</th><th>分值</th><th>占比</th></tr></thead>
+        <tbody>
+          <tr><td><b>写作</b></td><td>30 分钟 · 120–180 词</td><td>30 分钟 · 150–200 词</td><td>106.5</td><td>15%</td></tr>
+          <tr><td><b>听力</b></td><td>25 分钟 · 短篇新闻 7 + 长对话 8 + 听力篇章 10</td><td>30 分钟 · 长对话 8 + 听力篇章 7 + 讲座/讲话 10</td><td>248.5</td><td>35%</td></tr>
+          <tr><td><b>阅读</b></td><td>40 分钟 · 选词填空 10 + 长篇匹配 10 + 仔细阅读 10</td><td>40 分钟 · 选词填空 10 + 长篇匹配 10 + 仔细阅读 10</td><td>248.5</td><td>35%</td></tr>
+          <tr><td><b>翻译</b></td><td>30 分钟 · 汉译英段落 140–160 字</td><td>30 分钟 · 汉译英段落 180–200 字</td><td>106.5</td><td>15%</td></tr>
+          <tr><td><b>合计</b></td><td>约 125 分钟</td><td>约 130 分钟</td><td>710</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note" style="margin-top:14px">成绩报告单不设“及格线”，但 <b>425 分</b>是普遍认可的四级达标参考分，也是多数院校允许报考六级、认定学位英语的门槛。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>备考三阶段</h2><p>把 8 周拆成“打基础—练分项—冲套卷”，每周都有可交付的成果。</p></div></div>
+    <div class="grid g3">
+      <div class="card">
+        <span class="chip">第 1–3 周</span>
+        <h3 style="margin-top:10px">基础期</h3>
+        <p class="muted">每天 50 个核心词 + 1 个语法点。目标：把高频词表过 2 遍，能拆解长难句主干。</p>
+        <div class="steps" style="margin-top:12px">
+          <div class="step"><p>词汇：闪卡 + 词表，早晚各一轮</p></div>
+          <div class="step"><p>语法：非谓语、从句、虚拟三件套</p></div>
+          <div class="step"><p>听力：每日 1 篇短新闻精听</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="chip m">第 4–6 周</span>
+        <h3 style="margin-top:10px">强化期</h3>
+        <p class="muted">分项限时训练，写作模板与翻译表达同步固化。目标：单科正确率稳定在 60% 以上。</p>
+        <div class="steps" style="margin-top:12px">
+          <div class="step"><p>阅读：仔细阅读每篇限时 9 分钟</p></div>
+          <div class="step"><p>写作：每周 2 篇，套用三段式</p></div>
+          <div class="step"><p>翻译：每周 3 段，积累文化/社会词块</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="chip a">第 7–8 周</span>
+        <h3 style="margin-top:10px">冲刺期</h3>
+        <p class="muted">全真套卷 + 错题复盘。目标：适应考试节奏，写作翻译 30 分钟内收尾。</p>
+        <div class="steps" style="margin-top:12px">
+          <div class="step"><p>每两天 1 套真题，严格计时</p></div>
+          <div class="step"><p>错题按“词汇/语法/逻辑”分类回看</p></div>
+          <div class="step"><p>背 10 组万能句式，考场直接套</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>资料分区</h2><p>按需进入，每个板块都可单独使用。</p></div></div>
+    <div class="grid g4">
+      <a class="card entry" href="#cet4"><div class="ico">4</div><h3>四级专区</h3><p>核心词汇、语法七讲、写作模板、翻译热词、听力阅读技巧</p><span class="arr">→</span></a>
+      <a class="card entry" href="#cet6"><div class="ico" style="background:rgba(0,184,148,.12);color:#00795d">6</div><h3>六级专区</h3><p>进阶词汇、句式升级、议论型作文模板、长难句拆解</p><span class="arr">→</span></a>
+      <a class="card entry" href="#words"><div class="ico" style="background:rgba(255,159,67,.14);color:#c96a00">A</div><h3>词汇闪卡</h3><p>88 个核心词条，翻卡记忆、随机抽查、可搜索</p><span class="arr">→</span></a>
+      <a class="card entry" href="#quiz"><div class="ico" style="background:rgba(242,85,122,.12);color:#c32a4f">?</div><h3>能力自测</h3><p>18 道词汇与语法题，即时判分并给解析</p><span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 四级专区 ================= -->
+<section class="view" id="view-cet4">
+  <div class="kicker">CET-4</div>
+  <h1>四级专区</h1>
+  <p class="lead">四级的关键是把“能看懂”变成“快看懂”：词汇量约 4000–4500，语法以基础句法为主，得分重心在听力与阅读（合计 70%）。</p>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>一、考场时间怎么分</h2><p>先写作文，再放听力，听力结束立刻收答题卡一，之后才是阅读与翻译。</p></div></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>顺序</th><th>模块</th><th>建议用时</th><th>关键提示</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>写作</td><td>25–28 分钟</td><td>5 分钟列提纲，20 分钟成文，留 3 分钟查主谓一致与拼写</td></tr>
+          <tr><td>2</td><td>听力</td><td>25 分钟</td><td>录音只放一遍，提前扫选项，边听边涂卡</td></tr>
+          <tr><td>3</td><td>选词填空</td><td>8 分钟</td><td>先判词性再选词，15 个词填 10 空</td></tr>
+          <tr><td>4</td><td>长篇阅读匹配</td><td>12 分钟</td><td>先读题干圈关键词，再回原文扫读</td></tr>
+          <tr><td>5</td><td>仔细阅读</td><td>16 分钟</td><td>两篇共 10 题，每题 8–9 分钟一篇</td></tr>
+          <tr><td>6</td><td>翻译</td><td>25 分钟</td><td>先拆句再译，不会的词用上位词替代</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note warn" style="margin-top:14px"><b>易失分点：</b>听力结束后答题卡一立即收走，务必边听边涂；作文写到 180 词以上再停，字数不足直接扣分。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>二、四级高频词汇</h2><p>按字母序排列，音标与例句一并给出；完整词表可在“词汇闪卡”里翻卡抽查。</p></div></div>
+    <div class="tools">
+      <div class="seg" id="seg4">
+        <button class="on" data-lv="4" data-tbl="tbl4">四级（48 词）</button>
+        <button data-lv="6" data-tbl="tbl6">六级</button>
+      </div>
+      <input type="search" id="q4" placeholder="搜索单词或中文释义，如 abandon / 放弃">
+    </div>
+    <div class="tbl-wrap"><table><thead><tr><th style="width:150px">单词</th><th style="width:130px">音标</th><th style="width:60px">词性</th><th>释义与例句</th></tr></thead><tbody id="tbl4"></tbody></table></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>三、语法七讲</h2><p>四级语法不考“定义”，只考“能不能在句子里认出来”。这七个点覆盖了绝大多数结构题与长难句。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3><span class="chip">1</span>非谓语动词</h3>
+        <p class="muted">to do 表目的/将来；doing 表主动/进行；done 表被动/完成。判断口诀：看它和逻辑主语是主动还是被动。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">Seen from the top of the tower, the city looks like a map.</div><div class="cn">从塔顶看，城市像一张地图。（city 是被看 → 用 done）</div></div>
+        <p class="muted">高频结构：<i>be busy doing / spend time doing / have sth done / avoid doing</i></p>
+      </div>
+      <div class="card">
+        <h3><span class="chip">2</span>定语从句</h3>
+        <p class="muted">先找先行词，再看从句缺什么成分：缺主语/宾语用 which/that/who；缺状语用 where/when/why。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">This is the very book that I have been looking for.</div><div class="cn">先行词被 very/only/all 修饰时，只能用 that。</div></div>
+      </div>
+      <div class="card">
+        <h3><span class="chip">3</span>虚拟语气</h3>
+        <p class="muted">与现在事实相反用过去式（be 用 were）；与过去相反用 had done；It is high time that + 过去式。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">If I were you, I would take the chance.</div><div class="cn">If I were… / I wish I had… / It is time we took action.</div></div>
+      </div>
+      <div class="card">
+        <h3><span class="chip">4</span>主谓一致</h3>
+        <p class="muted">The number of + 复数 → 单数谓语；A number of + 复数 → 复数谓语；each/every/either 作主语用单数。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">The number of students who take part-time jobs is increasing.</div><div class="cn">中心词是 number，谓语用 is。</div></div>
+      </div>
+      <div class="card">
+        <h3><span class="chip">5</span>倒装</h3>
+        <p class="muted">否定词（not until / never / seldom / hardly）置于句首要部分倒装；Only + 状语置于句首时主句倒装。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">Only when the meeting was over did he learn the truth.</div><div class="cn">从句不倒装，主句倒装。</div></div>
+      </div>
+      <div class="card">
+        <h3><span class="chip">6</span>名词性从句</h3>
+        <p class="muted">主语从句缺成分用 what（= the thing that）；不缺成分用 that；表“是否”用 whether。</p>
+        <div class="tpl" style="margin-top:10px"><div class="en">What he said at the meeting surprised everyone.</div><div class="cn">从句缺 said 的宾语 → what。</div></div>
+      </div>
+      <div class="card" style="grid-column:1/-1">
+        <h3><span class="chip">7</span>比较结构与强调句</h3>
+        <div class="grid g2" style="gap:12px">
+          <div class="tpl"><div class="en">The more you read, the more you know.</div><div class="cn">the + 比较级, the + 比较级：越……越……</div></div>
+          <div class="tpl"><div class="en">It is not until midnight that he goes to bed.</div><div class="cn">强调句 It is/was + 被强调部分 + that…</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>四、写作模板（120–180 词）</h2><p>三段式最稳：引出话题 → 分析原因/影响 → 给出建议或结论。模板只背框架，中间内容必须自己填。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>现象解释型（最常考）</h3>
+        <div class="tpl"><div class="en">第一段：Nowadays, ______ has become a common phenomenon on campus. According to a recent survey, ______.</div><div class="cn">开门见山点出现象，用数据/调查句增强可信度。</div></div>
+        <div class="tpl"><div class="en">第二段：Several factors contribute to this trend. To begin with, ______. What's more, ______.</div><div class="cn">两个原因即可，用 To begin with / What's more / Finally 递进。</div></div>
+        <div class="tpl"><div class="en">第三段：In my view, it is high time that we ______. Only in this way can we ______.</div><div class="cn">结尾给建议 + 倒装句收束，句式分立刻体现。</div></div>
+      </div>
+      <div class="card">
+        <h3>书信 / 建议信</h3>
+        <div class="tpl"><div class="en">Dear ______, I am writing to ______.</div><div class="cn">开头一句说明写信目的，不要客套太多。</div></div>
+        <div class="tpl"><div class="en">As far as I am concerned, it would be advisable to ______. For one thing, ______. For another, ______.</div><div class="cn">建议主体：先总后分，每条建议配一个理由。</div></div>
+        <div class="tpl"><div class="en">I would appreciate it if you could take my suggestions into consideration.</div><div class="cn">结尾固定句式，礼貌且高级。</div></div>
+        <p class="muted" style="margin-top:8px">落款：Yours sincerely, Li Ming（题目给定名字照抄）</p>
+      </div>
+    </div>
+    <div class="note good" style="margin-top:14px"><b>加分细节：</b>每段首句用连接词（To begin with / Moreover / As a result），全文至少出现 1 个从句、1 个非谓语、1 个倒装或强调句；避免同一句式重复三次。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>五、翻译高频表达</h2><p>四级翻译多为中国文化与社会生活类段落。先把“词块”背成条件反射，考场上只需拼装。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>传统文化</h3>
+        <div class="tbl-wrap" style="border:0"><table><tbody>
+          <tr><td>春节</td><td class="wd">the Spring Festival</td></tr>
+          <tr><td>压岁钱 / 红包</td><td class="wd">lucky money / red envelope</td></tr>
+          <tr><td>团圆饭</td><td class="wd">family reunion dinner</td></tr>
+          <tr><td>书法 / 国画</td><td class="wd">calligraphy / traditional Chinese painting</td></tr>
+          <tr><td>京剧 / 皮影戏</td><td class="wd">Peking Opera / shadow puppetry</td></tr>
+          <tr><td>二十四节气</td><td class="wd">the 24 solar terms</td></tr>
+          <tr><td>中医 / 针灸</td><td class="wd">traditional Chinese medicine / acupuncture</td></tr>
+          <tr><td>非物质文化遗产</td><td class="wd">intangible cultural heritage</td></tr>
+          <tr><td>起源于…… / 已有……年历史</td><td class="wd">originate from / date back to … years ago</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="card">
+        <h3>社会与科技</h3>
+        <div class="tbl-wrap" style="border:0"><table><tbody>
+          <tr><td>高铁</td><td class="wd">high-speed rail</td></tr>
+          <tr><td>移动支付 / 扫码支付</td><td class="wd">mobile payment / scan to pay</td></tr>
+          <tr><td>共享单车 / 共享经济</td><td class="wd">bike-sharing / sharing economy</td></tr>
+          <tr><td>网购 / 快递</td><td class="wd">online shopping / express delivery</td></tr>
+          <tr><td>人工智能 / 大数据</td><td class="wd">artificial intelligence / big data</td></tr>
+          <tr><td>乡村振兴 / 脱贫攻坚</td><td class="wd">rural revitalization / poverty alleviation</td></tr>
+          <tr><td>碳达峰、碳中和</td><td class="wd">carbon peak and carbon neutrality</td></tr>
+          <tr><td>发挥着重要作用</td><td class="wd">play an important role in</td></tr>
+          <tr><td>越来越受到……的欢迎</td><td class="wd">be increasingly popular with</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:14px"><b>翻译三步法：</b>① 断句（一个逗号一个意群）→ ② 定主谓（谁做什么）→ ③ 补修饰（定语从句、分词短语、介词短语）。遇到不会的词，用上位词替换，例如“刺绣”不会写就写 <i>a traditional handicraft</i>，句子通顺比单词精确更重要。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>六、听力与阅读技巧</h2><p>这两块占 70%，是四级真正的分水岭。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>听力（短篇新闻 / 长对话 / 篇章）</h3>
+        <div class="steps">
+          <div class="step"><p><b>预读选项：</b>放音前的 15 秒扫完 3–4 题选项，圈出人名、数字、地点、动词。</p></div>
+          <div class="step"><p><b>抓首句：</b>新闻的第一句通常就是导语，含 5W1H，第一题答案多在这里。</p></div>
+          <div class="step"><p><b>同义替换：</b>正确选项几乎不会照抄原文，听到 <i>cut down</i> 要想到选项里的 <i>reduce</i>。</p></div>
+          <div class="step"><p><b>别纠结：</b>漏掉一题立刻放弃，跟着录音往下走，一题 7.1 分不值得放弃后面三题。</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>阅读（选词 / 匹配 / 仔细阅读）</h3>
+        <div class="steps">
+          <div class="step"><p><b>选词填空：</b>先给 15 个词标词性（n./v./a./ad.），再按空格前后判断，最后用词义筛选。每题 3.55 分，不要花超过 8 分钟。</p></div>
+          <div class="step"><p><b>长篇匹配：</b>先读 10 个题干，圈专有名词、数字、大写词；回原文只扫段落首尾句。</p></div>
+          <div class="step"><p><b>仔细阅读：</b>题干定位 → 原文找同义句 → 对比选项。含 <i>all / never / only</i> 的绝对化选项多为错项。</p></div>
+          <div class="step"><p><b>时间红线：</b>单篇 9 分钟，超时先蒙一个再走。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 六级专区 ================= -->
+<section class="view" id="view-cet6">
+  <div class="kicker">CET-6</div>
+  <h1>六级专区</h1>
+  <p class="lead">六级不是“四级加强版”，而是要求更高的抽象表达与更快的处理速度：词汇量约 5500–6000，听力语速提升，阅读长难句密集，写作要求 150–200 词且要有论证层次。</p>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>一、与四级的四个关键差别</h2><p>知道差在哪，才知道力气该往哪儿使。</p></div></div>
+    <div class="grid g4">
+      <div class="card"><span class="chip r">词汇</span><h3 style="margin-top:8px">抽象词变多</h3><p class="muted">大量学术与评论类词汇：ambiguous、coherent、consolidate、deteriorate，常以同义替换形式出现。</p></div>
+      <div class="card"><span class="chip r">听力</span><h3 style="margin-top:8px">讲座型材料</h3><p class="muted">新增讲座/讲话（10 题），篇幅长、无题干，需要边听边记结构笔记。</p></div>
+      <div class="card"><span class="chip r">阅读</span><h3 style="margin-top:8px">句子更长</h3><p class="muted">一句话常有 2–3 层修饰，先剥出主谓宾再看修饰，否则读完忘了主语。</p></div>
+      <div class="card"><span class="chip r">写作</span><h3 style="margin-top:8px">要有论证</h3><p class="muted">不能只罗列现象，必须给出理由链与例证，句式要有变化。</p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>二、六级核心词汇</h2><p>40 个高频进阶词，多数是阅读正确选项的直接来源。</p></div></div>
+    <div class="tools"><input type="search" id="q6" placeholder="搜索六级单词或释义，如 ambiguous / 模糊"></div>
+    <div class="tbl-wrap"><table><thead><tr><th style="width:160px">单词</th><th style="width:140px">音标</th><th style="width:60px">词性</th><th>释义与例句</th></tr></thead><tbody id="tbl6"></tbody></table></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>三、长难句拆解四步</h2><p>六级的阅读障碍 80% 来自句子结构，不是单词不认识。</p></div></div>
+    <div class="card">
+      <div class="grid g2">
+        <div>
+          <div class="steps">
+            <div class="step"><p><b>找谓语：</b>先锁定句子唯一的谓语动词，其余动词都是非谓语或从句谓语。</p></div>
+            <div class="step"><p><b>切分：</b>在 that / which / who / when / 介词短语处切段，把长句拆成 3–4 个意群。</p></div>
+            <div class="step"><p><b>去修饰：</b>把定语、同位语、插入语括起来，先读主干。</p></div>
+            <div class="step"><p><b>还原：</b>把修饰逐层加回去，确认指代（it / they / this 指谁）。</p></div>
+          </div>
+        </div>
+        <div>
+          <div class="tpl"><div class="en">The assumption that economic growth will automatically improve people's well-being, which has long dominated policy-making, is now being questioned by a growing number of scholars.</div><div class="cn">主干：The assumption … is now being questioned. that 引导同位语从句解释 assumption；which 引导非限制性定语从句修饰 assumption。</div></div>
+          <p class="muted">译文：经济增长会自动改善民众福祉——这一长期主导政策制定的假设，如今正受到越来越多学者的质疑。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>四、写作模板（150–200 词）</h2><p>六级作文更像“小型议论文”：观点明确、论证分层、结尾升华。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>名言 / 观点型</h3>
+        <div class="tpl"><div class="en">第一段：As the saying goes, "______." This proverb conveys a simple yet profound truth: ______.</div><div class="cn">引名言 → 点题，第二句必须把名言翻译成自己的理解。</div></div>
+        <div class="tpl"><div class="en">第二段：The value of this idea can hardly be overstated. A case in point is ______, who/which ______. Had it not been for ______, ______ would not have ______.</div><div class="cn">举例 + 虚拟语气倒装（Had it not been for…）是六级句式加分点。</div></div>
+        <div class="tpl"><div class="en">第三段：Therefore, it is advisable that we ______, for only by doing so can we ______.</div><div class="cn">建议 + only by 倒装收尾。</div></div>
+      </div>
+      <div class="card">
+        <h3>对比选择 / 问题解决型</h3>
+        <div class="tpl"><div class="en">第一段：When it comes to ______, opinions vary from person to person. Some maintain that ______, while others argue that ______.</div><div class="cn">双方观点并列，用 while 对比，避免 but 单一。</div></div>
+        <div class="tpl"><div class="en">第二段：From my perspective, the latter view carries more weight, mainly because ______. To illustrate, ______.</div><div class="cn">表态 + 理由 + 例证，三句成段。</div></div>
+        <div class="tpl"><div class="en">第三段：To tackle this problem, joint efforts are required. The government should ______, and individuals ought to ______.</div><div class="cn">解决型结尾：主体分层（政府/学校/个人）。</div></div>
+      </div>
+    </div>
+    <div class="note good" style="margin-top:14px"><b>高级替换词（阅卷加分）：</b>important → crucial / vital；many → a multitude of；think → maintain / hold the view that；get → obtain / acquire；show → demonstrate；because of → owing to / in light of；very → exceedingly；in my opinion → from my perspective。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>五、六级翻译：从“译对”到“译顺”</h2><p>六级段落更长更抽象，评分看重句子结构与逻辑连接，而非逐字对应。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>常用逻辑连接</h3>
+        <div class="tbl-wrap" style="border:0"><table><tbody>
+          <tr><td>随着……</td><td class="wd">with the development of / as … </td></tr>
+          <tr><td>不仅……而且……</td><td class="wd">not only … but also …</td></tr>
+          <tr><td>与此同时</td><td class="wd">meanwhile / at the same time</td></tr>
+          <tr><td>这使得……成为可能</td><td class="wd">which makes it possible to …</td></tr>
+          <tr><td>据估计 / 据统计</td><td class="wd">it is estimated that / statistics show that</td></tr>
+          <tr><td>为……提供了保障</td><td class="wd">provide a guarantee for …</td></tr>
+          <tr><td>日益增长的需求</td><td class="wd">the growing demand for …</td></tr>
+          <tr><td>被誉为 / 被认为是</td><td class="wd">be regarded as / be hailed as</td></tr>
+        </tbody></table></div>
+      </div>
+      <div class="card">
+        <h3>长句处理三招</h3>
+        <div class="steps">
+          <div class="step"><p><b>拆：</b>中文一逗到底，英文要断句。一个句号里最多两个从句。</p></div>
+          <div class="step"><p><b>合：</b>重复的主语用定语从句或分词合并，如“这座城市人口众多。它位于长江边。”→ <i>The city, which has a large population, lies on the Yangtze River.</i></p></div>
+          <div class="step"><p><b>换：</b>中文动词多，英文名词多。“大力发展教育”可译作 <i>vigorous development of education</i>。</p></div>
+        </div>
+        <div class="note warn" style="margin-top:12px">宁可用简单句译完整，也不要为了“高级”堆砌从句写错结构。语法错误扣分远大于句式朴素。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>六、听力与阅读提分点</h2><p>六级听力的胜负在“预判”，阅读的胜负在“定位”。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>听力难点突破</h3>
+        <div class="steps">
+          <div class="step"><p><b>讲座题：</b>开头 30 秒一定给主题，记下 3 个关键词；听到 <i>first / another / finally</i> 就是分层信号，每个分层对应一题。</p></div>
+          <div class="step"><p><b>长对话：</b>注意说话人态度转折（<i>Actually / To be honest / But</i>），转折后往往是答案。</p></div>
+          <div class="step"><p><b>精听方法：</b>一篇材料听 3 遍——第 1 遍做题，第 2 遍逐句听写关键词，第 3 遍跟读模仿语调。</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>阅读提分节奏</h3>
+        <div class="steps">
+          <div class="step"><p><b>顺序建议：</b>仔细阅读（20 分钟，71 分）→ 长篇匹配（12 分钟，71 分）→ 选词填空（8 分钟，35.5 分）。分值高的先做。</p></div>
+          <div class="step"><p><b>定位词优先级：</b>专有名词 &gt; 数字时间 &gt; 生僻名词 &gt; 普通动词。形容词和副词不能当定位词。</p></div>
+          <div class="step"><p><b>选项排除：</b>偷换范围（some→all）、因果倒置、无中生有，这三类占错项的大多数。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 词汇闪卡 ================= -->
+<section class="view" id="view-words">
+  <div class="kicker">Vocabulary</div>
+  <h1>词汇闪卡</h1>
+  <p class="lead">点击卡片翻转看释义与例句。建议“看词想义 → 翻卡核对 → 不会的记到生词本”，每天新词 30 个、复习旧词 50 个。</p>
+
+  <div class="sec" style="margin-top:26px">
+    <div class="tools">
+      <div class="seg" id="fcSeg">
+        <button class="on" data-lv="all">全部</button>
+        <button data-lv="4">四级</button>
+        <button data-lv="6">六级</button>
+      </div>
+      <button class="btn btn-g" id="fcShuffle">随机打乱</button>
+      <button class="btn btn-g" id="fcFlip">翻卡</button>
+    </div>
+    <div class="grid g2" style="align-items:start">
+      <div>
+        <div class="flashcard" id="fc">
+          <div class="fc-inner">
+            <div class="fc-face fc-front">
+              <div class="fc-word" id="fcW">abandon</div>
+              <div class="fc-phon" id="fcP">/əˈbændən/</div>
+              <div class="fc-pos" id="fcO">v.</div>
+              <div class="fc-hint">点击卡片翻转</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="mean" id="fcM">放弃；抛弃</div>
+              <div class="ex" id="fcE"></div>
+              <div class="fc-hint">再点一次返回单词</div>
+            </div>
+          </div>
+        </div>
+        <div class="fc-bar">
+          <button class="btn btn-g" id="fcPrev">← 上一个</button>
+          <div class="progress"><i id="fcBar" style="width:0%"></i></div>
+          <span class="fc-count" id="fcCount">1 / 88</span>
+          <button class="btn btn-p" id="fcNext">下一个 →</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>背词方法（亲测有效）</h3>
+        <div class="steps" style="margin-top:10px">
+          <div class="step"><p><b>只认不背拼写：</b>四级阅读听力占 70%，先做到“看到能反应”，写作高频词再单独练拼写。</p></div>
+          <div class="step"><p><b>记词块不记单词：</b>记 <i>attach importance to</i>，别只记 attach。</p></div>
+          <div class="step"><p><b>三次见面法：</b>当天、第 2 天、第 7 天各复习一次，比一次背 30 遍有效。</p></div>
+          <div class="step"><p><b>做减法：</b>已经认识三遍以上的词划掉，只留“模糊词”，词表会越背越薄。</p></div>
+        </div>
+        <div class="note" style="margin-top:14px">背词顺序建议：<b>动词 &gt; 形容词 &gt; 名词 &gt; 副词</b>。动词决定句子骨架，形容词决定态度，这两类在阅读选项里出现频率最高。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 自测 ================= -->
+<section class="view" id="view-quiz">
+  <div class="kicker">Self-test</div>
+  <h1>能力自测</h1>
+  <p class="lead">18 道题，覆盖高频词汇辨析与核心语法。选完点“提交答案”查看得分与逐题解析，建议 15 分钟内完成。</p>
+
+  <div class="sec" style="margin-top:26px">
+    <div class="grid" style="grid-template-columns:1fr 280px;align-items:start;gap:20px" id="quizLayout">
+      <div class="card" id="quizBox"></div>
+      <div class="card score" id="scoreBox">
+        <h3>答题进度</h3>
+        <p class="muted" style="margin-bottom:12px">已答 <b id="answered">0</b> / 18</p>
+        <div class="progress" style="height:8px"><i id="quizBar" style="width:0%"></i></div>
+        <div id="result" style="display:none;margin-top:16px">
+          <div style="font-size:34px;font-family:'Noto Serif SC',serif;color:var(--brand-d)" id="scoreNum">0</div>
+          <p class="muted" id="scoreTip"></p>
+        </div>
+        <div style="display:grid;gap:8px;margin-top:16px">
+          <button class="btn btn-p" id="submitQuiz">提交答案</button>
+          <button class="btn btn-g" id="resetQuiz">重新开始</button>
+        </div>
+        <p class="muted" style="margin-top:12px;font-size:12.5px">满分 18 分：≥15 分基础扎实，10–14 分需专项补漏，&lt;10 分建议先过词汇与语法七讲。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 学习计划 ================= -->
+<section class="view" id="view-plan">
+  <div class="kicker">Study plan</div>
+  <h1>8 周学习计划</h1>
+  <p class="lead">按周推进，每周一个明确产出。勾选完成情况会自动保存在本机浏览器，刷新不丢。</p>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>每周任务表</h2><p>若只剩 4 周，把每周任务合并成两周的量，保证真题套数不减。</p></div></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>周次</th><th>重点</th><th>每日任务</th><th>周末产出</th></tr></thead>
+        <tbody>
+          <tr><td>W1</td><td>词汇启动 + 语法框架</td><td>50 新词 + 复习；1 个语法点；1 篇短新闻精听</td><td>四级词表过完一遍，非谓语/从句笔记</td></tr>
+          <tr><td>W2</td><td>词汇巩固 + 阅读入门</td><td>50 新词；1 篇仔细阅读限时；10 个翻译词块</td><td>10 篇阅读，错题按类型归类</td></tr>
+          <tr><td>W3</td><td>听力专项</td><td>1 套听力 + 逐句精听；30 词复习</td><td>听力正确率记录，找出薄弱题型</td></tr>
+          <tr><td>W4</td><td>写作模板固化</td><td>2 天 1 篇作文；背 5 组开头句式</td><td>3 篇成稿，形成自己的模板</td></tr>
+          <tr><td>W5</td><td>翻译专项</td><td>每天 1 段翻译；积累 5 组文化/社会词块</td><td>7 段译文，与参考译文逐句对比</td></tr>
+          <tr><td>W6</td><td>真题分项限时</td><td>隔天 1 个模块限时训练</td><td>各模块用时与正确率基线</td></tr>
+          <tr><td>W7</td><td>全真套卷</td><td>每两天 1 套，严格计时</td><td>3 套完整成绩，错题清单</td></tr>
+          <tr><td>W8</td><td>复盘 + 状态调整</td><td>只做错题与高频词；背万能句</td><td>错题本过 2 遍，考场时间表</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div><h2>每日打卡清单</h2><p>完成一项勾一项，进度自动保存。</p></div></div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="fc-bar" style="margin:0 0 10px">
+          <span class="fc-count">今日完成 <b id="planDone">0</b> / 10</span>
+          <div class="progress"><i id="planBar" style="width:0%"></i></div>
+          <button class="btn btn-g" id="planReset" style="padding:6px 14px;font-size:13px">清空</button>
+        </div>
+        <div id="planList"></div>
+      </div>
+      <div class="card">
+        <h3>考场前一天做什么</h3>
+        <div class="steps" style="margin-top:10px">
+          <div class="step"><p>只看错题本和高频词，不碰新题、不背新词。</p></div>
+          <div class="step"><p>把写作模板默写一遍，确认开头三句能不看稿写出。</p></div>
+          <div class="step"><p>准备证件、2B 铅笔、黑色签字笔、耳机（含备用电池）。</p></div>
+          <div class="step"><p>确认考场位置与出发时间，提前 40 分钟到场。</p></div>
+        </div>
+        <div class="note good" style="margin-top:14px"><b>答题顺序小贴士：</b>作文先写（趁头脑清醒），听力结束立刻涂卡，阅读按“仔细阅读 → 匹配 → 选词”的顺序做，最后留 25 分钟给翻译。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">四六级备考站 · 资料整理自常见考纲与真题规律，仅供备考参考 ｜ 内容可按需自行增补</div>
+</footer>
+
+<script>
+/* ================= 数据 ================= */
+var WORDS = [
+  {w:"abandon",p:"/əˈbændən/",o:"v.",m:"放弃；抛弃；遗弃",e:"He abandoned his plan to study abroad.",lv:4},
+  {w:"absorb",p:"/əbˈsɔːb/",o:"v.",m:"吸收；使专心",e:"Plants absorb carbon dioxide from the air.",lv:4},
+  {w:"abstract",p:"/ˈæbstrækt/",o:"a./n.",m:"抽象的；摘要",e:"Abstract ideas are hard to grasp without examples.",lv:4},
+  {w:"abundant",p:"/əˈbʌndənt/",o:"a.",m:"丰富的；充裕的",e:"The region has abundant water resources.",lv:4},
+  {w:"accelerate",p:"/əkˈseləreɪt/",o:"v.",m:"加速；促进",e:"The government aims to accelerate economic growth.",lv:4},
+  {w:"access",p:"/ˈækses/",o:"n./v.",m:"通道；使用权；进入",e:"Students have free access to the library.",lv:4},
+  {w:"accommodate",p:"/əˈkɒmədeɪt/",o:"v.",m:"容纳；适应；提供住宿",e:"The hall can accommodate 500 people.",lv:4},
+  {w:"accomplish",p:"/əˈkʌmplɪʃ/",o:"v.",m:"完成；实现",e:"We accomplished the task ahead of schedule.",lv:4},
+  {w:"accumulate",p:"/əˈkjuːmjəleɪt/",o:"v.",m:"积累；堆积",e:"Knowledge accumulates through daily reading.",lv:4},
+  {w:"accurate",p:"/ˈækjərət/",o:"a.",m:"准确的；精确的",e:"The report gives an accurate description of the accident.",lv:4},
+  {w:"acknowledge",p:"/əkˈnɒlɪdʒ/",o:"v.",m:"承认；答谢；确认收到",e:"He acknowledged that he had made a mistake.",lv:4},
+  {w:"acquire",p:"/əˈkwaɪə/",o:"v.",m:"获得；习得",e:"Children acquire language with amazing speed.",lv:4},
+  {w:"adequate",p:"/ˈædɪkwət/",o:"a.",m:"足够的；适当的",e:"The salary is adequate for a single person.",lv:4},
+  {w:"adjust",p:"/əˈdʒʌst/",o:"v.",m:"调整；适应",e:"It takes time to adjust to a new environment.",lv:4},
+  {w:"adopt",p:"/əˈdɒpt/",o:"v.",m:"采用；收养",e:"The school adopted a new teaching method.",lv:4},
+  {w:"advocate",p:"/ˈædvəkeɪt/",o:"v./n.",m:"提倡；拥护者",e:"Many experts advocate a balanced diet.",lv:4},
+  {w:"alternative",p:"/ɔːlˈtɜːnətɪv/",o:"n./a.",m:"替代方案；可供替代的",e:"Cycling is a green alternative to driving.",lv:4},
+  {w:"ambitious",p:"/æmˈbɪʃəs/",o:"a.",m:"有雄心的；野心勃勃的",e:"She is ambitious and never gives up.",lv:4},
+  {w:"anticipate",p:"/ænˈtɪsɪpeɪt/",o:"v.",m:"预料；期望",e:"We anticipate a rise in demand next year.",lv:4},
+  {w:"apparent",p:"/əˈpærənt/",o:"a.",m:"明显的；表面上的",e:"It was apparent that he was nervous.",lv:4},
+  {w:"appeal",p:"/əˈpiːl/",o:"v./n.",m:"呼吁；吸引；上诉",e:"The design appeals to young consumers.",lv:4},
+  {w:"appreciate",p:"/əˈpriːʃieɪt/",o:"v.",m:"欣赏；感激；理解",e:"I appreciate your help very much.",lv:4},
+  {w:"approach",p:"/əˈprəʊtʃ/",o:"n./v.",m:"方法；接近",e:"We need a new approach to the problem.",lv:4},
+  {w:"appropriate",p:"/əˈprəʊpriət/",o:"a.",m:"合适的；恰当的",e:"Casual clothes are not appropriate for the interview.",lv:4},
+  {w:"assess",p:"/əˈses/",o:"v.",m:"评估；估价",e:"Teachers assess students' progress each term.",lv:4},
+  {w:"assign",p:"/əˈsaɪn/",o:"v.",m:"分配；指派",e:"The teacher assigned us a research project.",lv:4},
+  {w:"assume",p:"/əˈsjuːm/",o:"v.",m:"假定；承担",e:"Don't assume that everyone agrees with you.",lv:4},
+  {w:"attach",p:"/əˈtætʃ/",o:"v.",m:"附上；使依附；重视",e:"Please attach your resume to the email.",lv:4},
+  {w:"attempt",p:"/əˈtempt/",o:"v./n.",m:"尝试；企图",e:"He made an attempt to break the record.",lv:4},
+  {w:"attitude",p:"/ˈætɪtjuːd/",o:"n.",m:"态度；看法",e:"A positive attitude matters more than talent.",lv:4},
+  {w:"attribute",p:"/əˈtrɪbjuːt/",o:"v./n.",m:"归因于；属性",e:"She attributes her success to hard work.",lv:4},
+  {w:"authority",p:"/ɔːˈθɒrəti/",o:"n.",m:"权威；当局；权限",e:"The local authorities closed the road.",lv:4},
+  {w:"available",p:"/əˈveɪləbl/",o:"a.",m:"可获得的；有空的",e:"Tickets are still available online.",lv:4},
+  {w:"aware",p:"/əˈweə/",o:"a.",m:"意识到的；知道的",e:"People are increasingly aware of food safety.",lv:4},
+  {w:"balance",p:"/ˈbæləns/",o:"n./v.",m:"平衡；余额",e:"It is important to balance work and rest.",lv:4},
+  {w:"barrier",p:"/ˈbæriə/",o:"n.",m:"障碍；屏障",e:"Language is no longer a barrier to trade.",lv:4},
+  {w:"benefit",p:"/ˈbenɪfɪt/",o:"n./v.",m:"益处；使受益",e:"Regular exercise benefits both body and mind.",lv:4},
+  {w:"boost",p:"/buːst/",o:"v./n.",m:"促进；提高",e:"The policy boosted local employment.",lv:4},
+  {w:"brief",p:"/briːf/",o:"a./v.",m:"简短的；简要介绍",e:"He gave a brief introduction to the topic.",lv:4},
+  {w:"budget",p:"/ˈbʌdʒɪt/",o:"n.",m:"预算",e:"Traveling on a tight budget requires planning.",lv:4},
+  {w:"campaign",p:"/kæmˈpeɪn/",o:"n.",m:"运动；活动；竞选",e:"The city launched a recycling campaign.",lv:4},
+  {w:"capable",p:"/ˈkeɪpəbl/",o:"a.",m:"有能力的；能干的",e:"She is capable of handling the pressure.",lv:4},
+  {w:"capacity",p:"/kəˈpæsəti/",o:"n.",m:"容量；能力；职位",e:"The stadium has a capacity of 60,000.",lv:4},
+  {w:"challenge",p:"/ˈtʃælɪndʒ/",o:"n./v.",m:"挑战；质疑",e:"Climate change is a global challenge.",lv:4},
+  {w:"commit",p:"/kəˈmɪt/",o:"v.",m:"承诺；犯（错）；投入",e:"He committed himself to finishing the project.",lv:4},
+  {w:"compete",p:"/kəmˈpiːt/",o:"v.",m:"竞争；比赛",e:"Small shops find it hard to compete with malls.",lv:4},
+  {w:"comprehensive",p:"/ˌkɒmprɪˈhensɪv/",o:"a.",m:"全面的；综合的",e:"The book offers a comprehensive review.",lv:4},
+  {w:"concentrate",p:"/ˈkɒnsntreɪt/",o:"v.",m:"集中（注意力）；浓缩",e:"I can't concentrate with the TV on.",lv:4},
+
+  {w:"abolish",p:"/əˈbɒlɪʃ/",o:"v.",m:"废除；取消",e:"The law abolishing the tax was passed last year.",lv:6},
+  {w:"abrupt",p:"/əˈbrʌpt/",o:"a.",m:"突然的；生硬的",e:"The meeting came to an abrupt end.",lv:6},
+  {w:"absurd",p:"/əbˈsɜːd/",o:"a.",m:"荒谬的；可笑的",e:"It seems absurd to blame the weather.",lv:6},
+  {w:"acute",p:"/əˈkjuːt/",o:"a.",m:"敏锐的；严重的；急性的",e:"There is an acute shortage of nurses.",lv:6},
+  {w:"adhere",p:"/ədˈhɪə/",o:"v.",m:"坚持；黏附",e:"All members must adhere to the rules.",lv:6},
+  {w:"adjacent",p:"/əˈdʒeɪsnt/",o:"a.",m:"邻近的；毗连的",e:"The hotel is adjacent to the airport.",lv:6},
+  {w:"adverse",p:"/ˈædvɜːs/",o:"a.",m:"不利的；有害的",e:"The drug has few adverse effects.",lv:6},
+  {w:"aesthetic",p:"/iːsˈθetɪk/",o:"a.",m:"审美的；美学的",e:"The building has great aesthetic value.",lv:6},
+  {w:"alleviate",p:"/əˈliːvieɪt/",o:"v.",m:"减轻；缓解",e:"We need measures to alleviate traffic jams.",lv:6},
+  {w:"ambiguous",p:"/æmˈbɪɡjuəs/",o:"a.",m:"模棱两可的；含糊的",e:"His answer was deliberately ambiguous.",lv:6},
+  {w:"amend",p:"/əˈmend/",o:"v.",m:"修改；修正",e:"The committee amended the draft bill.",lv:6},
+  {w:"analogy",p:"/əˈnælədʒi/",o:"n.",m:"类比；比喻",e:"He drew an analogy between the brain and a computer.",lv:6},
+  {w:"anonymous",p:"/əˈnɒnɪməs/",o:"a.",m:"匿名的；无名的",e:"The donation was made by an anonymous giver.",lv:6},
+  {w:"articulate",p:"/ɑːˈtɪkjuleɪt/",o:"v./a.",m:"清楚表达；表达清晰的",e:"She articulated her concerns calmly.",lv:6},
+  {w:"assert",p:"/əˈsɜːt/",o:"v.",m:"断言；维护（权利）",e:"He asserted that the data were reliable.",lv:6},
+  {w:"authentic",p:"/ɔːˈθentɪk/",o:"a.",m:"真实的；正宗的",e:"This is an authentic Italian restaurant.",lv:6},
+  {w:"avert",p:"/əˈvɜːt/",o:"v.",m:"避免；转移（目光）",e:"Quick action averted a major accident.",lv:6},
+  {w:"bleak",p:"/bliːk/",o:"a.",m:"荒凉的；暗淡的",e:"The economic outlook remains bleak.",lv:6},
+  {w:"coherent",p:"/kəʊˈhɪərənt/",o:"a.",m:"连贯的；一致的",e:"A good essay needs a coherent structure.",lv:6},
+  {w:"coincide",p:"/ˌkəʊɪnˈsaɪd/",o:"v.",m:"同时发生；相符",e:"My holiday coincided with the festival.",lv:6},
+  {w:"collaborate",p:"/kəˈlæbəreɪt/",o:"v.",m:"合作；协作",e:"The two universities collaborate on research.",lv:6},
+  {w:"commence",p:"/kəˈmens/",o:"v.",m:"开始；着手",e:"The ceremony will commence at nine.",lv:6},
+  {w:"compelling",p:"/kəmˈpelɪŋ/",o:"a.",m:"令人信服的；引人入胜的",e:"She made a compelling argument.",lv:6},
+  {w:"compensate",p:"/ˈkɒmpenseɪt/",o:"v.",m:"补偿；弥补",e:"Nothing can compensate for the lost time.",lv:6},
+  {w:"comply",p:"/kəmˈplaɪ/",o:"v.",m:"遵守；服从",e:"All factories must comply with safety standards.",lv:6},
+  {w:"comprise",p:"/kəmˈpraɪz/",o:"v.",m:"构成；包括",e:"The committee comprises ten members.",lv:6},
+  {w:"conceive",p:"/kənˈsiːv/",o:"v.",m:"构想；设想；怀胎",e:"It is hard to conceive of a world without the internet.",lv:6},
+  {w:"concise",p:"/kənˈsaɪs/",o:"a.",m:"简洁的；简明的",e:"Please keep your summary concise.",lv:6},
+  {w:"conform",p:"/kənˈfɔːm/",o:"v.",m:"符合；遵从",e:"The product conforms to international standards.",lv:6},
+  {w:"consensus",p:"/kənˈsensəs/",o:"n.",m:"共识；一致意见",e:"The group finally reached a consensus.",lv:6},
+  {w:"consolidate",p:"/kənˈsɒlɪdeɪt/",o:"v.",m:"巩固；合并",e:"Review helps consolidate new knowledge.",lv:6},
+  {w:"constrain",p:"/kənˈstreɪn/",o:"v.",m:"限制；约束",e:"Limited funds constrained the project.",lv:6},
+  {w:"contemplate",p:"/ˈkɒntəmpleɪt/",o:"v.",m:"沉思；考虑",e:"He contemplated changing his career.",lv:6},
+  {w:"contradict",p:"/ˌkɒntrəˈdɪkt/",o:"v.",m:"反驳；与……矛盾",e:"The results contradict earlier findings.",lv:6},
+  {w:"controversial",p:"/ˌkɒntrəˈvɜːʃl/",o:"a.",m:"有争议的",e:"The plan remains highly controversial.",lv:6},
+  {w:"credible",p:"/ˈkredəbl/",o:"a.",m:"可信的；可靠的",e:"We need credible evidence to support the claim.",lv:6},
+  {w:"curb",p:"/kɜːb/",o:"v./n.",m:"抑制；路缘",e:"New rules aim to curb plastic waste.",lv:6},
+  {w:"deliberate",p:"/dɪˈlɪbərət/",o:"a.",m:"故意的；审慎的",e:"The mistake was deliberate, not accidental.",lv:6},
+  {w:"deteriorate",p:"/dɪˈtɪəriəreɪt/",o:"v.",m:"恶化；变坏",e:"His health deteriorated rapidly.",lv:6},
+  {w:"diminish",p:"/dɪˈmɪnɪʃ/",o:"v.",m:"减少；削弱",e:"The pain gradually diminished.",lv:6}
+];
+
+var QUIZ = [
+  {q:"The company had to ______ the project because of the funding cut.",o:["abandon","abolish","absorb","abuse"],a:0,e:"abandon 指放弃（计划、项目）；abolish 指废除（制度、法律）。"},
+  {q:"New regulations are intended to ______ plastic waste.",o:["cure","curb","curl","curve"],a:1,e:"curb 抑制、控制；curve 是“弯曲”，拼写相近但词义无关。"},
+  {q:"He finally ______ that he had made a wrong decision.",o:["accumulated","accommodated","acknowledged","accelerated"],a:2,e:"acknowledge 承认；后面接 that 从句表示“承认某事”。"},
+  {q:"Don't ______ that everyone agrees with you.",o:["assume","assess","assign","assist"],a:0,e:"assume 假定；assess 评估，assign 分配，assist 协助。"},
+  {q:"Her arrival ______ with the start of the storm.",o:["collaborated","comprised","compensated","coincided"],a:3,e:"coincide with 与……同时发生；collaborate 是“合作”。"},
+  {q:"The new medicine can ______ the pain effectively.",o:["allocate","alleviate","alter","allege"],a:1,e:"alleviate 减轻（痛苦、问题），六级高频词。"},
+  {q:"All staff must ______ with the safety rules.",o:["apply","supply","comply","reply"],a:2,e:"comply with 遵守；apply for 申请，apply to 适用于。"},
+  {q:"______ from the top of the tower, the city looks like a map.",o:["Seen","Seeing","To see","Having seen"],a:0,e:"city 是“被看”，用过去分词作状语。"},
+  {q:"It is high time that we ______ action to protect the environment.",o:["take","took","will take","are taking"],a:1,e:"It is high time that + 一般过去时（虚拟语气）。"},
+  {q:"Only when the meeting was over ______ the truth.",o:["he learned","did he learn","learned he","he did learn"],a:1,e:"Only + 状语从句置于句首，主句用部分倒装，从句不倒装。"},
+  {q:"The reason ______ he was late is that he missed the bus.",o:["why","that","which","for"],a:0,e:"先行词是 reason，从句缺原因状语，用关系副词 why（= for which）。"},
+  {q:"Not until midnight ______ the report.",o:["did he finish","he finished","he did finish","finished he"],a:0,e:"Not until 置于句首，主句部分倒装；从句用陈述语序。"},
+  {q:"______ he said at the meeting surprised everyone.",o:["That","What","Which","It"],a:1,e:"主语从句缺 said 的宾语，用 what 引导。"},
+  {q:"If I ______ you, I would take the chance.",o:["am","was","were","had been"],a:2,e:"与现在事实相反的虚拟语气，be 动词一律用 were。"},
+  {q:"The number of students who ______ part-time jobs ______ increasing.",o:["take; is","takes; are","take; are","takes; is"],a:0,e:"who 指代 students 用 take；主句中心词是 number，谓语用 is。"},
+  {q:"This is the very book ______ I have been looking for.",o:["which","that","what","who"],a:1,e:"先行词被 the very 修饰时，关系代词只能用 that。"},
+  {q:"______ hard he tried, he could not solve the problem.",o:["However","Whatever","No matter","Although"],a:0,e:"However + 形容词/副词 + 主谓，表示“无论多么……”。"},
+  {q:"The two universities ______ on the research project last year.",o:["coincided","comprised","collaborated","consolidated"],a:2,e:"collaborate on 就……开展合作。"}
+];
+
+/* ================= 视图切换 ================= */
+function goView(){
+  var id = (location.hash || "#home").replace("#","");
+  var target = document.getElementById("view-" + id);
+  if(!target){ id = "home"; target = document.getElementById("view-home"); }
+  var views = document.querySelectorAll(".view");
+  for(var i=0;i<views.length;i++) views[i].classList.remove("on");
+  target.classList.add("on");
+  var links = document.querySelectorAll("[data-nav]");
+  for(var j=0;j<links.length;j++){
+    links[j].classList.toggle("on", links[j].getAttribute("data-nav") === id);
+  }
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",goView);
+goView();
+
+/* ================= 词表渲染 ================= */
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function hi(text,kw){
+  if(!kw) return esc(text);
+  var idx = text.toLowerCase().indexOf(kw.toLowerCase());
+  if(idx < 0) return esc(text);
+  return esc(text.slice(0,idx)) + "<mark>" + esc(text.slice(idx, idx+kw.length)) + "</mark>" + esc(text.slice(idx+kw.length));
+}
+function renderTable(tbodyId, lv, kw){
+  var tb = document.getElementById(tbodyId);
+  if(!tb) return;
+  var rows = "", n = 0;
+  for(var i=0;i<WORDS.length;i++){
+    var d = WORDS[i];
+    if(lv && d.lv !== lv) continue;
+    if(kw){
+      var s = (d.w + d.m).toLowerCase();
+      if(s.indexOf(kw.toLowerCase()) < 0) continue;
+    }
+    n++;
+    rows += "<tr><td class='wd'>" + hi(d.w,kw) + "</td><td class='phon'>" + d.p + "</td><td>" + d.o + "</td><td>" + hi(d.m,kw) + "<br><span class='phon'>" + esc(d.e) + "</span></td></tr>";
+  }
+  tb.innerHTML = rows || "<tr><td colspan='4' class='muted'>没有匹配的词条</td></tr>";
+}
+renderTable("tbl4", 4, "");
+renderTable("tbl6", 6, "");
+
+var q4 = document.getElementById("q4");
+if(q4) q4.addEventListener("input", function(){ renderTable("tbl4", 4, this.value.trim()); });
+var q6 = document.getElementById("q6");
+if(q6) q6.addEventListener("input", function(){ renderTable("tbl6", 6, this.value.trim()); });
+
+var seg4 = document.getElementById("seg4");
+if(seg4){
+  seg4.addEventListener("click", function(e){
+    var b = e.target.closest("button");
+    if(!b) return;
+    var btns = seg4.querySelectorAll("button");
+    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+    b.classList.add("on");
+    var lv = +b.getAttribute("data-lv");
+    var kw = (q4.value || "").trim();
+    renderTable("tbl4", lv, kw);
+  });
+}
+
+/* ================= 闪卡 ================= */
+var fcState = {lv:"all", list:[], i:0};
+var fcEl = document.getElementById("fc");
+
+function buildFcList(){
+  fcState.list = WORDS.filter(function(d){ return fcState.lv === "all" || d.lv === +fcState.lv; });
+  fcState.i = 0;
+  paintFc();
+}
+function paintFc(){
+  var d = fcState.list[fcState.i];
+  if(!d) return;
+  document.getElementById("fcW").textContent = d.w;
+  document.getElementById("fcP").textContent = d.p;
+  document.getElementById("fcO").textContent = d.o + "  ·  " + (d.lv === 4 ? "CET-4" : "CET-6");
+  document.getElementById("fcM").textContent = d.m;
+  var stem = d.e.slice(0, Math.max(3, d.w.length - 2));
+  var ex = d.e.split(stem).join("<b>" + stem + "</b>");
+  document.getElementById("fcE").innerHTML = ex;
+  document.getElementById("fcCount").textContent = (fcState.i + 1) + " / " + fcState.list.length;
+  document.getElementById("fcBar").style.width = ((fcState.i + 1) / fcState.list.length * 100) + "%";
+  fcEl.classList.remove("flip");
+}
+if(fcEl){
+  fcEl.addEventListener("click", function(){ fcEl.classList.toggle("flip"); });
+  document.getElementById("fcNext").addEventListener("click", function(e){
+    e.stopPropagation();
+    fcState.i = (fcState.i + 1) % fcState.list.length; paintFc();
+  });
+  document.getElementById("fcPrev").addEventListener("click", function(e){
+    e.stopPropagation();
+    fcState.i = (fcState.i - 1 + fcState.list.length) % fcState.list.length; paintFc();
+  });
+  document.getElementById("fcFlip").addEventListener("click", function(e){
+    e.stopPropagation(); fcEl.classList.toggle("flip");
+  });
+  document.getElementById("fcShuffle").addEventListener("click", function(e){
+    e.stopPropagation();
+    for(var i=fcState.list.length-1;i>0;i--){
+      var j = Math.floor(Math.random()*(i+1));
+      var t = fcState.list[i]; fcState.list[i] = fcState.list[j]; fcState.list[j] = t;
+    }
+    fcState.i = 0; paintFc();
+  });
+  var fcSeg = document.getElementById("fcSeg");
+  fcSeg.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var btns = fcSeg.querySelectorAll("button");
+    for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+    b.classList.add("on");
+    fcState.lv = b.getAttribute("data-lv");
+    buildFcList();
+  });
+  buildFcList();
+}
+
+/* ================= 自测 ================= */
+var quizState = {picked:{}, done:false};
+var quizBox = document.getElementById("quizBox");
+if(quizBox){
+  var html = "";
+  QUIZ.forEach(function(item, qi){
+    html += "<div class='q'><div class='q-t'><i>" + (qi+1) + ".</i>" + esc(item.q) + "</div><div class='opts'>";
+    item.o.forEach(function(op, oi){
+      html += "<button class='opt' data-q='" + qi + "' data-o='" + oi + "'>" + String.fromCharCode(65+oi) + ". " + esc(op) + "</button>";
+    });
+    html += "</div><div class='exp' id='exp" + qi + "'>" + esc(item.e) + "</div></div>";
+  });
+  quizBox.innerHTML = html;
+
+  quizBox.addEventListener("click", function(e){
+    var b = e.target.closest(".opt");
+    if(!b || quizState.done) return;
+    var qi = +b.getAttribute("data-q");
+    quizState.picked[qi] = +b.getAttribute("data-o");
+    var group = b.parentNode.querySelectorAll(".opt");
+    for(var i=0;i<group.length;i++) group[i].classList.remove("sel");
+    b.classList.add("sel");
+    var n = Object.keys(quizState.picked).length;
+    document.getElementById("answered").textContent = n;
+    document.getElementById("quizBar").style.width = (n / QUIZ.length * 100) + "%";
+  });
+
+  document.getElementById("submitQuiz").addEventListener("click", function(){
+    if(quizState.done) return;
+    var score = 0;
+    QUIZ.forEach(function(item, qi){
+      var opts = quizBox.querySelectorAll(".opt[data-q='" + qi + "']");
+      for(var i=0;i<opts.length;i++){
+        var oi = +opts[i].getAttribute("data-o");
+        opts[i].classList.remove("sel");
+        if(oi === item.a) opts[i].classList.add("ok");
+        if(quizState.picked[qi] === oi && oi !== item.a) opts[i].classList.add("no");
+      }
+      document.getElementById("exp" + qi).classList.add("show");
+      if(quizState.picked[qi] === item.a) score++;
+    });
+    quizState.done = true;
+    document.getElementById("scoreNum").textContent = score + " / " + QUIZ.length;
+    var tip = score >= 15 ? "基础扎实，可以进入真题限时训练。" : (score >= 10 ? "有一定基础，建议按错题类型专项补漏。" : "基础较薄弱，先过一遍词汇闪卡与语法七讲。");
+    document.getElementById("scoreTip").textContent = tip;
+    document.getElementById("result").style.display = "block";
+    document.getElementById("answered").textContent = Object.keys(quizState.picked).length;
+  });
+
+  document.getElementById("resetQuiz").addEventListener("click", function(){
+    quizState = {picked:{}, done:false};
+    var all = quizBox.querySelectorAll(".opt");
+    for(var i=0;i<all.length;i++) all[i].className = "opt";
+    var exps = quizBox.querySelectorAll(".exp");
+    for(var j=0;j<exps.length;j++) exps[j].classList.remove("show");
+    document.getElementById("result").style.display = "none";
+    document.getElementById("answered").textContent = "0";
+    document.getElementById("quizBar").style.width = "0%";
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
+
+/* ================= 学习计划打卡 ================= */
+var PLAN = [
+  "背 50 个新词（闪卡/词表）",
+  "复习前一天的 50 个词",
+  "精听 1 篇短新闻（听写关键词）",
+  "精读 1 篇仔细阅读（限时 9 分钟）",
+  "记 5 个翻译词块",
+  "拆解 3 个长难句",
+  "写 1 段作文（开头或论证段）",
+  "跟读 10 分钟听力原文",
+  "整理今日错题到错题本",
+  "睡前复盘：今日最难的一个知识点"
+];
+var planList = document.getElementById("planList");
+if(planList){
+  var saved = {};
+  try{ saved = JSON.parse(localStorage.getItem("cet_plan") || "{}"); }catch(err){ saved = {}; }
+  var html2 = "";
+  PLAN.forEach(function(txt, i){
+    var ck = saved["p" + i] ? "checked" : "";
+    html2 += "<div class='plan-day'><input type='checkbox' id='p" + i + "' " + ck + "><label for='p" + i + "'>" + txt + "</label></div>";
+  });
+  planList.innerHTML = html2;
+
+  var refreshPlan = function(){
+    var boxes = planList.querySelectorAll("input");
+    var n = 0, obj = {};
+    for(var i=0;i<boxes.length;i++){
+      if(boxes[i].checked){ n++; obj["p" + i] = 1; }
+    }
+    document.getElementById("planDone").textContent = n;
+    document.getElementById("planBar").style.width = (n / PLAN.length * 100) + "%";
+    try{ localStorage.setItem("cet_plan", JSON.stringify(obj)); }catch(err){}
+  };
+  planList.addEventListener("change", refreshPlan);
+  refreshPlan();
+
+  document.getElementById("planReset").addEventListener("click", function(){
+    var boxes = planList.querySelectorAll("input");
+    for(var i=0;i<boxes.length;i++) boxes[i].checked = false;
+    refreshPlan();
+  });
+}
+</script>
+</body>
+</html>
